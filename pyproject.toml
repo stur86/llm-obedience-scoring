@@ -1,0 +1,30 @@
+[project]
+name = "llm-obedience-scoring"
+version = "0.1.0"
+description = "Probing how instruction phrasing strength trades off sycophancy vs. factuality in small instruction-tuned LLMs."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # model inference
+    "torch",
+    "transformers",
+    "accelerate",          # required for device_map="auto"
+    "python-dotenv>=1.2.2", # loads HF_TOKEN from .env
+    # reporting / plots
+    "seaborn>=0.13",
+    "matplotlib>=3.8",
+    "pandas>=2.0",
+]
+
+# torch is pulled from the CUDA 12.6 wheel index (matches the dev machine).
+# Drop this section (and reinstall) to fall back to the default PyPI wheels.
+[[tool.uv.index]]
+name = "torch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "torch-cu126" }]
+
+[tool.uv]
+package = false

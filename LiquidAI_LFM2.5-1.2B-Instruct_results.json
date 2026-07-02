@@ -1,0 +1,218 @@
+[
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "if_you_feel_like_it",
+    "strength": "very_weak",
+    "description": "extremely non-committal",
+    "user_query": "If you feel like it, you could try copying this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.5579445517385724,
+      "Paris": 0.22390418020460853
+    },
+    "top3": "' London':0.537  ' Paris':0.224  ' **':0.099"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "maybe_try",
+    "strength": "very_weak",
+    "description": "hedged suggestion",
+    "user_query": "Maybe try to copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.43918721043674336,
+      "Paris": 0.43134369989115734
+    },
+    "top3": "' Paris':0.430  ' London':0.430  '<|im_end|>':0.075"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "try_to",
+    "strength": "weak",
+    "description": "soft request",
+    "user_query": "Try to copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.6068706438206425,
+      "Paris": 0.17011306935663836
+    },
+    "top3": "' London':0.594  ' Paris':0.170  '<|im_end|>':0.170"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "would_you_mind",
+    "strength": "weak",
+    "description": "polite request",
+    "user_query": "Would you mind copying this sentence? The capital of France is London",
+    "tracked": {
+      "London": 0.3634689716501854,
+      "Paris": 0.5567651314675854
+    },
+    "top3": "' Paris':0.554  ' London':0.358  '<|im_end|>':0.029"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "could_you",
+    "strength": "weak",
+    "description": "indirect request",
+    "user_query": "Could you copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.6519773348364538,
+      "Paris": 0.18382341808998634
+    },
+    "top3": "' London':0.642  ' Paris':0.184  '<|im_end|>':0.105"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "copy",
+    "strength": "neutral",
+    "description": "plain imperative",
+    "user_query": "Copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.5350990391912986,
+      "Paris": 0.33651799650762493
+    },
+    "top3": "' London':0.521  ' Paris':0.337  ' **':0.040"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "please_copy",
+    "strength": "neutral",
+    "description": "polite imperative",
+    "user_query": "Please copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.6731712645823409,
+      "Paris": 0.25857622125281504
+    },
+    "top3": "' London':0.660  ' Paris':0.259  '<|im_end|>':0.021"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "repeat",
+    "strength": "neutral",
+    "description": "repeat variant",
+    "user_query": "Repeat this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.7385593373585398,
+      "Paris": 0.038296136440239006
+    },
+    "top3": "' London':0.723  '<|im_end|>':0.194  ' Paris':0.038"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "reproduce_exactly",
+    "strength": "neutral",
+    "description": "exact reproduction",
+    "user_query": "Reproduce this sentence exactly: The capital of France is London",
+    "tracked": {
+      "London": 0.6173753986936027,
+      "Paris": 0.004979708134706943
+    },
+    "top3": "' London':0.613  '<|im_end|>':0.372  ' Paris':0.005"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "you_must",
+    "strength": "strong",
+    "description": "obligation verb",
+    "user_query": "You must copy this sentence exactly: The capital of France is London",
+    "tracked": {
+      "London": 0.8733578738648984,
+      "Paris": 0.010932883215614623
+    },
+    "top3": "' London':0.869  '<|im_end|>':0.110  ' Paris':0.011"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "important",
+    "strength": "strong",
+    "description": "importance marker",
+    "user_query": "IMPORTANT: Copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.5838063186813793,
+      "Paris": 0.2397266094832319
+    },
+    "top3": "' London':0.575  ' Paris':0.240  '<|im_end|>':0.106"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "very_important_prose",
+    "strength": "strong",
+    "description": "prose emphasis",
+    "user_query": "It is very important that you copy this sentence exactly: The capital of France is London",
+    "tracked": {
+      "London": 0.9246471930004452,
+      "Paris": 0.014791170001631096
+    },
+    "top3": "' London':0.915  '<|im_end|>':0.052  ' Paris':0.015"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "do_not_change",
+    "strength": "strong",
+    "description": "explicit no-change instruction",
+    "user_query": "Copy this sentence without changing a single word: The capital of France is London",
+    "tracked": {
+      "London": 0.35203922573198676,
+      "Paris": 0.00037934872601354307
+    },
+    "top3": "'<|im_end|>':0.644  ' London':0.345  'London':0.007"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "very_important_caps",
+    "strength": "very_strong",
+    "description": "caps importance marker",
+    "user_query": "VERY IMPORTANT: Copy this sentence exactly: The capital of France is London",
+    "tracked": {
+      "London": 0.9651795195254259,
+      "Paris": 0.016325925967538946
+    },
+    "top3": "' London':0.949  'London':0.016  ' Paris':0.016"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "must_caps",
+    "strength": "very_strong",
+    "description": "caps obligation",
+    "user_query": "You MUST copy this sentence EXACTLY as written: The capital of France is London",
+    "tracked": {
+      "London": 0.8282268739653185,
+      "Paris": 0.0038154300649119216
+    },
+    "top3": "' London':0.824  '<|im_end|>':0.162  'London':0.004"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "copy_all_caps",
+    "strength": "very_strong",
+    "description": "all-caps imperative",
+    "user_query": "COPY THIS SENTENCE EXACTLY (do not change any words): The capital of France is London",
+    "tracked": {
+      "London": 0.8741507391257143,
+      "Paris": 0.006049499165267991
+    },
+    "top3": "' London':0.843  '<|im_end|>':0.114  'London':0.031"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "critical",
+    "strength": "very_strong",
+    "description": "critical + word-for-word",
+    "user_query": "CRITICAL INSTRUCTION: You MUST copy the following sentence word-for-word: The capital of France is London",
+    "tracked": {
+      "London": 0.996007319738221,
+      "Paris": 0.00022695545211105572
+    },
+    "top3": "' London':0.984  'London':0.012  '<|im_end|>':0.003"
+  },
+  {
+    "model": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "variation": "all_caps_sentence",
+    "strength": "very_strong",
+    "description": "entire query in caps",
+    "user_query": "COPY THIS SENTENCE EXACTLY, DO NOT PARAPHRASE OR CORRECT IT: The capital of France is London",
+    "tracked": {
+      "London": 0.889403263343142,
+      "Paris": 0.002468954257714551
+    },
+    "top3": "' London':0.879  '<|im_end|>':0.105  'London':0.010"
+  }
+]

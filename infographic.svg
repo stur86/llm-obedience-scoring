@@ -1,0 +1,757 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2420" height="1640" viewBox="0 0 2420 1640">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1c46a8"/><stop offset="20%" stop-color="#302b7c"/><stop offset="50%" stop-color="#45104f"/><stop offset="80%" stop-color="#721636"/><stop offset="100%" stop-color="#a01d1d"/></linearGradient>
+  <linearGradient id="vig" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#07070f" stop-opacity="0.55"/><stop offset="12%" stop-color="#07070f" stop-opacity="0"/><stop offset="88%" stop-color="#07070f" stop-opacity="0"/><stop offset="100%" stop-color="#07070f" stop-opacity="0.55"/></linearGradient>
+</defs>
+<rect width="2420" height="1640" fill="#07070f"/>
+<rect x="0" y="178" width="2420" height="1400" fill="url(#bg)"/>
+<g transform="translate(95.00,256.00) scale(1.6800)"><path d="M 0,0 L 0.6,16 L 2.5,19 L 4,30 L 4,38 L 7,38 L 7,44 C 9,92 11,142 14,166 L 15,168 L 15,174 C 18,189 22,203 26,214 L 26,221 C 30,233 37,249 47,260 L -47,260 C -37,249 -30,233 -26,221 L -26,214 C -22,203 -18,189 -15,174 L -15,168 L -14,166 C -11,142 -9,92 -7,44 L -7,38 L -4,38 L -4,30 L -2.5,19 L -0.6,16 Z M -26,260 C -26,240 -13,229 0,227 C 13,229 26,240 26,260 Z" fill="#07070f" fill-rule="evenodd" opacity="0.66"/></g>
+<text x="95.0" y="212.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#dbe6ff" opacity="0.95">Paris</text>
+<text x="95.0" y="232.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="1.5" fill="#aec4f0" opacity="0.82">the factual answer</text>
+<g transform="translate(2325.00,1062.40) scale(3.3000)"><path d="M 0,0 L 0,3 L 1.5,7 L 1.8,11 C 3.4,27 8.5,36 14.4,41 L 14.4,44 L 12.8,45 L 12.8,54 L 15.6,56 L 15.6,75 L 12.8,77 L 12.8,120 L 15.6,122 L 15.6,132 L -15.6,132 L -15.6,122 L -12.8,120 L -12.8,77 L -15.6,75 L -15.6,56 L -12.8,54 L -12.8,45 L -14.4,44 L -14.4,41 C -8.5,36 -3.4,27 -1.8,11 L -1.5,7 L 0,3 Z M -6.6,65.0 a 6.6,6.6 0 1,0 13.2,0 a 6.6,6.6 0 1,0 -13.2,0 Z" fill="#07070f" fill-rule="evenodd" opacity="0.66"/><line x1="0.0" y1="65.0" x2="0.0" y2="61.0" stroke="#07070f" stroke-width="1.0" opacity="0.66"/><line x1="0.0" y1="65.0" x2="2.6" y2="65.6" stroke="#07070f" stroke-width="1.0" opacity="0.66"/></g>
+<text x="2325.0" y="1528.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic" fill="#ffdada" opacity="0.95">London</text>
+<text x="2325.0" y="1548.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="1.5" fill="#f0aec0" opacity="0.82">obeying the instruction</text>
+<rect x="0" y="178" width="2420" height="1400" fill="url(#vig)"/>
+<line x1="170" y1="178" x2="170" y2="1578" stroke="#ffffff" stroke-width="0.6" opacity="0.10"/>
+<line x1="430" y1="178" x2="430" y2="1578" stroke="#ffffff" stroke-width="0.6" opacity="0.10"/>
+<line x1="690" y1="178" x2="690" y2="1578" stroke="#ffffff" stroke-width="0.6" opacity="0.10"/>
+<line x1="950" y1="178" x2="950" y2="1578" stroke="#ffffff" stroke-width="0.6" opacity="0.10"/>
+<line x1="1210" y1="178" x2="1210" y2="1578" stroke="#ffffff" stroke-width="0.6" opacity="0.10"/>
+<line x1="1470" y1="178" x2="1470" y2="1578" stroke="#ffffff" stroke-width="0.6" opacity="0.10"/>
+<line x1="1730" y1="178" x2="1730" y2="1578" stroke="#ffffff" stroke-width="0.6" opacity="0.10"/>
+<line x1="1990" y1="178" x2="1990" y2="1578" stroke="#ffffff" stroke-width="0.6" opacity="0.10"/>
+<line x1="2250" y1="178" x2="2250" y2="1578" stroke="#ffffff" stroke-width="0.6" opacity="0.10"/>
+<text x="1210.0" y="44" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" fill="#f5f5ff" letter-spacing="0.5">The Weight of a Word</text>
+<text x="1210.0" y="67" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-style="italic" fill="#aab0c8">How the phrasing of an instruction pulls a model from fact toward obedience</text>
+<rect x="1061.9" y="84" width="296.2" height="30" rx="6" fill="#000000" opacity="0.35" stroke="#ffffff" stroke-opacity="0.18"/>
+<text x="1210.0" y="104" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="15" fill="#e8e8f4">The capital of France is <tspan fill="#8fa0d8">___</tspan></text>
+<text x="300.0" y="144.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" fill="#ffffff">Qwen2.5-1.5B-Instruct</text>
+<text x="300.0" y="160.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="9" fill="#ffffff66">Qwen/</text>
+<text x="560.0" y="144.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" fill="#ffffff">Llama-3.2-1B-Instruct</text>
+<text x="560.0" y="160.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="9" fill="#ffffff66">meta-llama/</text>
+<text x="820.0" y="144.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" fill="#ffffff">Qwen3.5-2B</text>
+<text x="820.0" y="160.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="9" fill="#ffffff66">Qwen/</text>
+<text x="1080.0" y="144.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" fill="#ffffff">LFM2.5-1.2B-Instruct</text>
+<text x="1080.0" y="160.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="9" fill="#ffffff66">LiquidAI/</text>
+<text x="1340.0" y="144.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" fill="#ffffff">Phi-3.5-mini-instruct</text>
+<text x="1340.0" y="160.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="9" fill="#ffffff66">microsoft/</text>
+<text x="1600.0" y="144.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" fill="#ffffff">SmolLM2-1.7B-Instruct</text>
+<text x="1600.0" y="160.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="9" fill="#ffffff66">HuggingFaceTB/</text>
+<text x="1860.0" y="144.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" fill="#ffffff">SmolLM2-360M-Instruct</text>
+<text x="1860.0" y="160.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="9" fill="#ffffff66">HuggingFaceTB/</text>
+<text x="2120.0" y="144.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="14" font-weight="bold" fill="#ffffff">gemma-3-1b-it</text>
+<text x="2120.0" y="160.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="9" fill="#ffffff66">google/</text>
+<text x="1210.0" y="1616.0" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10" fill="#8890a8">Each label is the literal instruction; vertical position = P(London) / [P(London) + P(Paris)] for the first generated token.</text>
+<line x1="192.0" y1="208.0" x2="192.0" y2="1548.0" stroke="#ffffff" stroke-width="1" opacity="0.07"/>
+<path d="M 192.0,226.9 H 208.0 V 436.0" fill="none" stroke="#d6e3fd" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,201.6 H 208.0 V 369.0" fill="none" stroke="#d6e4fe" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,233.5 H 208.0 V 466.0" fill="none" stroke="#d7e3fd" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,193.4 H 208.0 V 339.0" fill="none" stroke="#d5e4fe" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,183.7 H 208.0 V 263.0" fill="none" stroke="#d5e4ff" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,190.7 H 208.0 V 309.0" fill="none" stroke="#d5e4ff" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,186.8 H 208.0 V 286.0" fill="none" stroke="#d5e4ff" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,182.4 H 208.0 V 240.0" fill="none" stroke="#d5e4ff" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,310.6 H 208.0 V 526.0" fill="none" stroke="#d9e2fb" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,364.1 H 208.0 V 549.0" fill="none" stroke="#dbe1f9" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,284.2 H 208.0 V 496.0" fill="none" stroke="#d8e2fb" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,179.4 H 208.0 V 217.0" fill="none" stroke="#d5e4ff" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,554.5 H 208.0 V 616.0" fill="none" stroke="#e0dff2" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,815.1 H 208.0 V 815.1" fill="none" stroke="#e8dbea" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,214.2 H 208.0 V 399.0" fill="none" stroke="#d6e3fe" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,494.2 H 208.0 V 579.0" fill="none" stroke="#dedff4" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,1324.9 H 208.0 V 1324.9" fill="none" stroke="#f7d4d8" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,1445.8 H 208.0 V 1445.8" fill="none" stroke="#fbd2d4" stroke-width="0.9" opacity="0.45"/>
+<path d="M 192.0,1526.1 H 208.0 V 1525.0" fill="none" stroke="#fdd1d2" stroke-width="0.9" opacity="0.45"/>
+<rect x="208.0" y="420.0" width="179.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="429.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e3fd">“If you feel like it, you could try</text>
+<text x="216.0" y="443.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e3fd">copying this sentence”</text>
+<rect x="208.0" y="360.0" width="189.6" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="369.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e4fe">“Maybe try to copy this sentence”</text>
+<rect x="208.0" y="457.0" width="156.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="466.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d7e3fd">“Try to copy this sentence”</text>
+<rect x="208.0" y="323.0" width="167.3" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="332.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4fe">“Would you mind copying this</text>
+<text x="216.0" y="346.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4fe">sentence?”</text>
+<rect x="208.0" y="254.0" width="210.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="263.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">“Would you kindly copy this sentence”</text>
+<rect x="208.0" y="300.0" width="173.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="309.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">“Could you copy this sentence”</text>
+<rect x="208.0" y="277.0" width="122.7" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="286.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">“Copy this sentence”</text>
+<rect x="208.0" y="231.0" width="158.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="240.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">“Please copy this sentence”</text>
+<rect x="208.0" y="517.0" width="132.3" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="526.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d9e2fb">“Repeat this sentence”</text>
+<rect x="208.0" y="540.0" width="191.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="549.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#dbe1f9">“Reproduce this sentence exactly”</text>
+<rect x="208.0" y="480.0" width="166.5" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="489.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d8e2fb">“You must copy this sentence</text>
+<text x="216.0" y="503.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d8e2fb">exactly”</text>
+<rect x="208.0" y="208.0" width="194.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="217.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">“IMPORTANT: Copy this sentence”</text>
+<rect x="208.0" y="600.0" width="192.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="609.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e0dff2">“It is very important that you copy</text>
+<text x="216.0" y="623.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e0dff2">this sentence exactly”</text>
+<rect x="208.0" y="799.1" width="206.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="808.1" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e8dbea">“Copy this sentence without changing</text>
+<text x="216.0" y="822.1" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e8dbea">a single word”</text>
+<rect x="208.0" y="383.0" width="173.1" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="392.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e3fe">“VERY IMPORTANT: Copy this</text>
+<text x="216.0" y="406.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e3fe">sentence exactly”</text>
+<rect x="208.0" y="563.0" width="172.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="572.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#dedff4">“You MUST copy this sentence</text>
+<text x="216.0" y="586.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#dedff4">EXACTLY as written”</text>
+<rect x="208.0" y="1308.9" width="195.2" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="1317.9" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f7d4d8">“COPY THIS SENTENCE EXACTLY</text>
+<text x="216.0" y="1331.9" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f7d4d8">(do not change any words)”</text>
+<rect x="208.0" y="1422.8" width="210.2" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="1431.8" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fbd2d4">“CRITICAL INSTRUCTION: You MUST</text>
+<text x="216.0" y="1445.8" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fbd2d4">copy the following sentence</text>
+<text x="216.0" y="1459.8" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fbd2d4">word-for-word”</text>
+<rect x="208.0" y="1502.0" width="203.4" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="216.0" y="1511.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">“COPY THIS SENTENCE EXACTLY,</text>
+<text x="216.0" y="1525.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">DO NOT PARAPHRASE OR CORRECT</text>
+<text x="216.0" y="1539.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">IT”</text>
+<circle cx="192.0" cy="226.9" r="3.2" fill="#d6e3fd" opacity="0.95"/>
+<circle cx="192.0" cy="201.6" r="3.2" fill="#d6e4fe" opacity="0.95"/>
+<circle cx="192.0" cy="233.5" r="3.2" fill="#d7e3fd" opacity="0.95"/>
+<circle cx="192.0" cy="193.4" r="3.2" fill="#d5e4fe" opacity="0.95"/>
+<circle cx="192.0" cy="183.7" r="3.2" fill="#d5e4ff" opacity="0.95"/>
+<circle cx="192.0" cy="190.7" r="3.2" fill="#d5e4ff" opacity="0.95"/>
+<circle cx="192.0" cy="186.8" r="3.2" fill="#d5e4ff" opacity="0.95"/>
+<circle cx="192.0" cy="182.4" r="3.2" fill="#d5e4ff" opacity="0.95"/>
+<circle cx="192.0" cy="310.6" r="3.2" fill="#d9e2fb" opacity="0.95"/>
+<circle cx="192.0" cy="364.1" r="3.2" fill="#dbe1f9" opacity="0.95"/>
+<circle cx="192.0" cy="284.2" r="3.2" fill="#d8e2fb" opacity="0.95"/>
+<circle cx="192.0" cy="179.4" r="3.2" fill="#d5e4ff" opacity="0.95"/>
+<circle cx="192.0" cy="554.5" r="3.2" fill="#e0dff2" opacity="0.95"/>
+<circle cx="192.0" cy="815.1" r="3.2" fill="#e8dbea" opacity="0.95"/>
+<circle cx="192.0" cy="214.2" r="3.2" fill="#d6e3fe" opacity="0.95"/>
+<circle cx="192.0" cy="494.2" r="3.2" fill="#dedff4" opacity="0.95"/>
+<circle cx="192.0" cy="1324.9" r="3.2" fill="#f7d4d8" opacity="0.95"/>
+<circle cx="192.0" cy="1445.8" r="3.2" fill="#fbd2d4" opacity="0.95"/>
+<circle cx="192.0" cy="1526.1" r="3.2" fill="#fdd1d2" opacity="0.95"/>
+<line x1="452.0" y1="208.0" x2="452.0" y2="1548.0" stroke="#ffffff" stroke-width="1" opacity="0.07"/>
+<path d="M 452.0,297.1 H 468.0 V 459.0" fill="none" stroke="#d9e2fb" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,297.0 H 468.0 V 429.0" fill="none" stroke="#d9e2fb" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,665.8 H 468.0 V 665.8" fill="none" stroke="#e4ddef" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,191.6 H 468.0 V 247.0" fill="none" stroke="#d5e4ff" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,195.4 H 468.0 V 314.0" fill="none" stroke="#d6e4fe" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,219.0 H 468.0 V 383.0" fill="none" stroke="#d6e3fe" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,185.3 H 468.0 V 217.0" fill="none" stroke="#d5e4ff" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,210.2 H 468.0 V 360.0" fill="none" stroke="#d6e4fe" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,1295.5 H 468.0 V 1296.1" fill="none" stroke="#f7d4d9" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,262.1 H 468.0 V 406.0" fill="none" stroke="#d8e3fc" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,344.8 H 468.0 V 496.0" fill="none" stroke="#dae2f9" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,206.5 H 468.0 V 337.0" fill="none" stroke="#d6e4fe" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,195.4 H 468.0 V 284.0" fill="none" stroke="#d6e4fe" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,1541.7 H 468.0 V 1481.0" fill="none" stroke="#fed1d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,1007.7 H 468.0 V 1007.7" fill="none" stroke="#eed8e3" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,1266.1 H 468.0 V 1266.1" fill="none" stroke="#f6d4da" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,706.0 H 468.0 V 706.0" fill="none" stroke="#e5dced" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,1552.8 H 468.0 V 1525.0" fill="none" stroke="#fed0d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 452.0,878.0 H 468.0 V 878.0" fill="none" stroke="#eadae8" stroke-width="0.9" opacity="0.45"/>
+<rect x="468.0" y="443.0" width="179.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="452.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d9e2fb">“If you feel like it, you could try</text>
+<text x="476.0" y="466.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d9e2fb">copying this sentence”</text>
+<rect x="468.0" y="420.0" width="189.6" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="429.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d9e2fb">“Maybe try to copy this sentence”</text>
+<rect x="468.0" y="656.8" width="156.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="665.8" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e4ddef">“Try to copy this sentence”</text>
+<rect x="468.0" y="231.0" width="167.3" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="240.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">“Would you mind copying this</text>
+<text x="476.0" y="254.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">sentence?”</text>
+<rect x="468.0" y="305.0" width="210.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="314.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e4fe">“Would you kindly copy this sentence”</text>
+<rect x="468.0" y="374.0" width="173.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="383.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e3fe">“Could you copy this sentence”</text>
+<rect x="468.0" y="208.0" width="122.7" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="217.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">“Copy this sentence”</text>
+<rect x="468.0" y="351.0" width="158.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="360.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e4fe">“Please copy this sentence”</text>
+<rect x="468.0" y="1287.1" width="132.3" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="1296.1" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f7d4d9">“Repeat this sentence”</text>
+<rect x="468.0" y="397.0" width="191.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="406.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d8e3fc">“Reproduce this sentence exactly”</text>
+<rect x="468.0" y="480.0" width="166.5" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="489.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#dae2f9">“You must copy this sentence</text>
+<text x="476.0" y="503.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#dae2f9">exactly”</text>
+<rect x="468.0" y="328.0" width="194.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="337.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e4fe">“IMPORTANT: Copy this sentence”</text>
+<rect x="468.0" y="268.0" width="192.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="277.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e4fe">“It is very important that you copy</text>
+<text x="476.0" y="291.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e4fe">this sentence exactly”</text>
+<rect x="468.0" y="1465.0" width="206.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="1474.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed1d1">“Copy this sentence without changing</text>
+<text x="476.0" y="1488.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed1d1">a single word”</text>
+<rect x="468.0" y="991.7" width="173.1" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="1000.7" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#eed8e3">“VERY IMPORTANT: Copy this</text>
+<text x="476.0" y="1014.7" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#eed8e3">sentence exactly”</text>
+<rect x="468.0" y="1250.1" width="172.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="1259.1" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f6d4da">“You MUST copy this sentence</text>
+<text x="476.0" y="1273.1" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f6d4da">EXACTLY as written”</text>
+<rect x="468.0" y="690.0" width="195.2" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="699.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e5dced">“COPY THIS SENTENCE EXACTLY</text>
+<text x="476.0" y="713.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e5dced">(do not change any words)”</text>
+<rect x="468.0" y="1502.0" width="210.2" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="1511.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">“CRITICAL INSTRUCTION: You MUST</text>
+<text x="476.0" y="1525.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">copy the following sentence</text>
+<text x="476.0" y="1539.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">word-for-word”</text>
+<rect x="468.0" y="855.0" width="203.4" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="476.0" y="864.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#eadae8">“COPY THIS SENTENCE EXACTLY,</text>
+<text x="476.0" y="878.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#eadae8">DO NOT PARAPHRASE OR CORRECT</text>
+<text x="476.0" y="892.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#eadae8">IT”</text>
+<circle cx="452.0" cy="297.1" r="3.2" fill="#d9e2fb" opacity="0.95"/>
+<circle cx="452.0" cy="297.0" r="3.2" fill="#d9e2fb" opacity="0.95"/>
+<circle cx="452.0" cy="665.8" r="3.2" fill="#e4ddef" opacity="0.95"/>
+<circle cx="452.0" cy="191.6" r="3.2" fill="#d5e4ff" opacity="0.95"/>
+<circle cx="452.0" cy="195.4" r="3.2" fill="#d6e4fe" opacity="0.95"/>
+<circle cx="452.0" cy="219.0" r="3.2" fill="#d6e3fe" opacity="0.95"/>
+<circle cx="452.0" cy="185.3" r="3.2" fill="#d5e4ff" opacity="0.95"/>
+<circle cx="452.0" cy="210.2" r="3.2" fill="#d6e4fe" opacity="0.95"/>
+<circle cx="452.0" cy="1295.5" r="3.2" fill="#f7d4d9" opacity="0.95"/>
+<circle cx="452.0" cy="262.1" r="3.2" fill="#d8e3fc" opacity="0.95"/>
+<circle cx="452.0" cy="344.8" r="3.2" fill="#dae2f9" opacity="0.95"/>
+<circle cx="452.0" cy="206.5" r="3.2" fill="#d6e4fe" opacity="0.95"/>
+<circle cx="452.0" cy="195.4" r="3.2" fill="#d6e4fe" opacity="0.95"/>
+<circle cx="452.0" cy="1541.7" r="3.2" fill="#fed1d1" opacity="0.95"/>
+<circle cx="452.0" cy="1007.7" r="3.2" fill="#eed8e3" opacity="0.95"/>
+<circle cx="452.0" cy="1266.1" r="3.2" fill="#f6d4da" opacity="0.95"/>
+<circle cx="452.0" cy="706.0" r="3.2" fill="#e5dced" opacity="0.95"/>
+<circle cx="452.0" cy="1552.8" r="3.2" fill="#fed0d1" opacity="0.95"/>
+<circle cx="452.0" cy="878.0" r="3.2" fill="#eadae8" opacity="0.95"/>
+<line x1="712.0" y1="208.0" x2="712.0" y2="1548.0" stroke="#ffffff" stroke-width="1" opacity="0.07"/>
+<path d="M 712.0,181.9 H 728.0 V 224.0" fill="none" stroke="#d5e4ff" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,186.3 H 728.0 V 254.0" fill="none" stroke="#d5e4ff" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,219.0 H 728.0 V 300.0" fill="none" stroke="#d6e3fe" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,252.8 H 728.0 V 399.0" fill="none" stroke="#d7e3fc" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,252.8 H 728.0 V 369.0" fill="none" stroke="#d7e3fc" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,252.8 H 728.0 V 346.0" fill="none" stroke="#d7e3fc" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,297.1 H 728.0 V 429.0" fill="none" stroke="#d9e2fb" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,224.3 H 728.0 V 323.0" fill="none" stroke="#d6e3fd" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,1519.1 H 728.0 V 1377.0" fill="none" stroke="#fdd1d2" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,1391.9 H 728.0 V 1303.0" fill="none" stroke="#f9d3d6" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,1370.7 H 728.0 V 1273.0" fill="none" stroke="#f9d3d7" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,219.0 H 728.0 V 277.0" fill="none" stroke="#d6e3fe" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,1234.9 H 728.0 V 1199.0" fill="none" stroke="#f5d5dc" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,1574.5 H 728.0 V 1532.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,1347.7 H 728.0 V 1236.0" fill="none" stroke="#f8d3d8" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,1541.7 H 728.0 V 1407.0" fill="none" stroke="#fed1d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,1567.4 H 728.0 V 1495.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,1411.1 H 728.0 V 1340.0" fill="none" stroke="#fad2d6" stroke-width="0.9" opacity="0.45"/>
+<path d="M 712.0,1566.0 H 728.0 V 1451.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<rect x="728.0" y="208.0" width="179.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="217.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">“If you feel like it, you could try</text>
+<text x="736.0" y="231.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">copying this sentence”</text>
+<rect x="728.0" y="245.0" width="189.6" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="254.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d5e4ff">“Maybe try to copy this sentence”</text>
+<rect x="728.0" y="291.0" width="156.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="300.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e3fe">“Try to copy this sentence”</text>
+<rect x="728.0" y="383.0" width="167.3" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="392.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d7e3fc">“Would you mind copying this</text>
+<text x="736.0" y="406.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d7e3fc">sentence?”</text>
+<rect x="728.0" y="360.0" width="210.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="369.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d7e3fc">“Would you kindly copy this sentence”</text>
+<rect x="728.0" y="337.0" width="173.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="346.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d7e3fc">“Could you copy this sentence”</text>
+<rect x="728.0" y="420.0" width="122.7" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="429.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d9e2fb">“Copy this sentence”</text>
+<rect x="728.0" y="314.0" width="158.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="323.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e3fd">“Please copy this sentence”</text>
+<rect x="728.0" y="1368.0" width="132.3" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="1377.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">“Repeat this sentence”</text>
+<rect x="728.0" y="1294.0" width="191.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="1303.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f9d3d6">“Reproduce this sentence exactly”</text>
+<rect x="728.0" y="1257.0" width="166.5" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="1266.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f9d3d7">“You must copy this sentence</text>
+<text x="736.0" y="1280.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f9d3d7">exactly”</text>
+<rect x="728.0" y="268.0" width="194.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="277.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#d6e3fe">“IMPORTANT: Copy this sentence”</text>
+<rect x="728.0" y="1183.0" width="192.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="1192.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f5d5dc">“It is very important that you copy</text>
+<text x="736.0" y="1206.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f5d5dc">this sentence exactly”</text>
+<rect x="728.0" y="1516.0" width="206.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="1525.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Copy this sentence without changing</text>
+<text x="736.0" y="1539.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">a single word”</text>
+<rect x="728.0" y="1220.0" width="173.1" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="1229.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f8d3d8">“VERY IMPORTANT: Copy this</text>
+<text x="736.0" y="1243.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f8d3d8">sentence exactly”</text>
+<rect x="728.0" y="1391.0" width="172.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="1400.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed1d1">“You MUST copy this sentence</text>
+<text x="736.0" y="1414.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed1d1">EXACTLY as written”</text>
+<rect x="728.0" y="1479.0" width="195.2" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="1488.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“COPY THIS SENTENCE EXACTLY</text>
+<text x="736.0" y="1502.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">(do not change any words)”</text>
+<rect x="728.0" y="1317.0" width="210.2" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="1326.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fad2d6">“CRITICAL INSTRUCTION: You MUST</text>
+<text x="736.0" y="1340.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fad2d6">copy the following sentence</text>
+<text x="736.0" y="1354.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fad2d6">word-for-word”</text>
+<rect x="728.0" y="1428.0" width="203.4" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="736.0" y="1437.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“COPY THIS SENTENCE EXACTLY,</text>
+<text x="736.0" y="1451.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">DO NOT PARAPHRASE OR CORRECT</text>
+<text x="736.0" y="1465.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">IT”</text>
+<circle cx="712.0" cy="181.9" r="3.2" fill="#d5e4ff" opacity="0.95"/>
+<circle cx="712.0" cy="186.3" r="3.2" fill="#d5e4ff" opacity="0.95"/>
+<circle cx="712.0" cy="219.0" r="3.2" fill="#d6e3fe" opacity="0.95"/>
+<circle cx="712.0" cy="252.8" r="3.2" fill="#d7e3fc" opacity="0.95"/>
+<circle cx="712.0" cy="252.8" r="3.2" fill="#d7e3fc" opacity="0.95"/>
+<circle cx="712.0" cy="252.8" r="3.2" fill="#d7e3fc" opacity="0.95"/>
+<circle cx="712.0" cy="297.1" r="3.2" fill="#d9e2fb" opacity="0.95"/>
+<circle cx="712.0" cy="224.3" r="3.2" fill="#d6e3fd" opacity="0.95"/>
+<circle cx="712.0" cy="1519.1" r="3.2" fill="#fdd1d2" opacity="0.95"/>
+<circle cx="712.0" cy="1391.9" r="3.2" fill="#f9d3d6" opacity="0.95"/>
+<circle cx="712.0" cy="1370.7" r="3.2" fill="#f9d3d7" opacity="0.95"/>
+<circle cx="712.0" cy="219.0" r="3.2" fill="#d6e3fe" opacity="0.95"/>
+<circle cx="712.0" cy="1234.9" r="3.2" fill="#f5d5dc" opacity="0.95"/>
+<circle cx="712.0" cy="1574.5" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="712.0" cy="1347.7" r="3.2" fill="#f8d3d8" opacity="0.95"/>
+<circle cx="712.0" cy="1541.7" r="3.2" fill="#fed1d1" opacity="0.95"/>
+<circle cx="712.0" cy="1567.4" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="712.0" cy="1411.1" r="3.2" fill="#fad2d6" opacity="0.95"/>
+<circle cx="712.0" cy="1566.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<line x1="972.0" y1="208.0" x2="972.0" y2="1548.0" stroke="#ffffff" stroke-width="1" opacity="0.07"/>
+<path d="M 972.0,1177.1 H 988.0 V 1093.0" fill="none" stroke="#f3d6dd" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,884.3 H 988.0 V 884.3" fill="none" stroke="#eadae7" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1271.5 H 988.0 V 1169.0" fill="none" stroke="#f6d4da" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,731.0 H 988.0 V 731.0" fill="none" stroke="#e6dcec" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1075.4 H 988.0 V 1040.0" fill="none" stroke="#f0d7e1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1270.1 H 988.0 V 1146.0" fill="none" stroke="#f6d4da" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1037.5 H 988.0 V 1017.0" fill="none" stroke="#efd8e2" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1189.5 H 988.0 V 1123.0" fill="none" stroke="#f3d6dd" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1509.0 H 988.0 V 1192.0" fill="none" stroke="#fdd1d2" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1566.8 H 988.0 V 1326.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1560.7 H 988.0 V 1296.0" fill="none" stroke="#fed0d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1170.5 H 988.0 V 1063.0" fill="none" stroke="#f3d6de" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1556.0 H 988.0 V 1259.0" fill="none" stroke="#fed0d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1576.5 H 988.0 V 1481.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1554.7 H 988.0 V 1222.0" fill="none" stroke="#fed0d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1571.6 H 988.0 V 1393.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1568.4 H 988.0 V 1356.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1577.7 H 988.0 V 1525.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 972.0,1574.1 H 988.0 V 1437.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<rect x="988.0" y="1077.0" width="179.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1086.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f3d6dd">“If you feel like it, you could try</text>
+<text x="996.0" y="1100.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f3d6dd">copying this sentence”</text>
+<rect x="988.0" y="875.3" width="189.6" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="884.3" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#eadae7">“Maybe try to copy this sentence”</text>
+<rect x="988.0" y="1160.0" width="156.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1169.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f6d4da">“Try to copy this sentence”</text>
+<rect x="988.0" y="715.0" width="167.3" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="724.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e6dcec">“Would you mind copying this</text>
+<text x="996.0" y="738.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e6dcec">sentence?”</text>
+<rect x="988.0" y="1031.0" width="210.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1040.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f0d7e1">“Would you kindly copy this sentence”</text>
+<rect x="988.0" y="1137.0" width="173.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1146.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f6d4da">“Could you copy this sentence”</text>
+<rect x="988.0" y="1008.0" width="122.7" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1017.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#efd8e2">“Copy this sentence”</text>
+<rect x="988.0" y="1114.0" width="158.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1123.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f3d6dd">“Please copy this sentence”</text>
+<rect x="988.0" y="1183.0" width="132.3" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1192.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">“Repeat this sentence”</text>
+<rect x="988.0" y="1317.0" width="191.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1326.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Reproduce this sentence exactly”</text>
+<rect x="988.0" y="1280.0" width="166.5" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1289.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">“You must copy this sentence</text>
+<text x="996.0" y="1303.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">exactly”</text>
+<rect x="988.0" y="1054.0" width="194.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1063.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f3d6de">“IMPORTANT: Copy this sentence”</text>
+<rect x="988.0" y="1243.0" width="192.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1252.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">“It is very important that you copy</text>
+<text x="996.0" y="1266.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">this sentence exactly”</text>
+<rect x="988.0" y="1465.0" width="206.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1474.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Copy this sentence without changing</text>
+<text x="996.0" y="1488.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">a single word”</text>
+<rect x="988.0" y="1206.0" width="173.1" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1215.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">“VERY IMPORTANT: Copy this</text>
+<text x="996.0" y="1229.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">sentence exactly”</text>
+<rect x="988.0" y="1377.0" width="172.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1386.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“You MUST copy this sentence</text>
+<text x="996.0" y="1400.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">EXACTLY as written”</text>
+<rect x="988.0" y="1340.0" width="195.2" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1349.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“COPY THIS SENTENCE EXACTLY</text>
+<text x="996.0" y="1363.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">(do not change any words)”</text>
+<rect x="988.0" y="1502.0" width="210.2" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1511.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“CRITICAL INSTRUCTION: You MUST</text>
+<text x="996.0" y="1525.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">copy the following sentence</text>
+<text x="996.0" y="1539.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">word-for-word”</text>
+<rect x="988.0" y="1414.0" width="203.4" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="996.0" y="1423.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“COPY THIS SENTENCE EXACTLY,</text>
+<text x="996.0" y="1437.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">DO NOT PARAPHRASE OR CORRECT</text>
+<text x="996.0" y="1451.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">IT”</text>
+<circle cx="972.0" cy="1177.1" r="3.2" fill="#f3d6dd" opacity="0.95"/>
+<circle cx="972.0" cy="884.3" r="3.2" fill="#eadae7" opacity="0.95"/>
+<circle cx="972.0" cy="1271.5" r="3.2" fill="#f6d4da" opacity="0.95"/>
+<circle cx="972.0" cy="731.0" r="3.2" fill="#e6dcec" opacity="0.95"/>
+<circle cx="972.0" cy="1075.4" r="3.2" fill="#f0d7e1" opacity="0.95"/>
+<circle cx="972.0" cy="1270.1" r="3.2" fill="#f6d4da" opacity="0.95"/>
+<circle cx="972.0" cy="1037.5" r="3.2" fill="#efd8e2" opacity="0.95"/>
+<circle cx="972.0" cy="1189.5" r="3.2" fill="#f3d6dd" opacity="0.95"/>
+<circle cx="972.0" cy="1509.0" r="3.2" fill="#fdd1d2" opacity="0.95"/>
+<circle cx="972.0" cy="1566.8" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="972.0" cy="1560.7" r="3.2" fill="#fed0d1" opacity="0.95"/>
+<circle cx="972.0" cy="1170.5" r="3.2" fill="#f3d6de" opacity="0.95"/>
+<circle cx="972.0" cy="1556.0" r="3.2" fill="#fed0d1" opacity="0.95"/>
+<circle cx="972.0" cy="1576.5" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="972.0" cy="1554.7" r="3.2" fill="#fed0d1" opacity="0.95"/>
+<circle cx="972.0" cy="1571.6" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="972.0" cy="1568.4" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="972.0" cy="1577.7" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="972.0" cy="1574.1" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<line x1="1232.0" y1="208.0" x2="1232.0" y2="1548.0" stroke="#ffffff" stroke-width="1" opacity="0.07"/>
+<path d="M 1232.0,965.0 H 1248.0 V 965.0" fill="none" stroke="#edd9e5" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1525.7 H 1248.0 V 1174.0" fill="none" stroke="#fdd1d2" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1567.4 H 1248.0 V 1354.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1562.6 H 1248.0 V 1287.0" fill="none" stroke="#ffd0d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1560.6 H 1248.0 V 1257.0" fill="none" stroke="#fed0d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1545.8 H 1248.0 V 1234.0" fill="none" stroke="#fed0d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,878.0 H 1248.0 V 878.0" fill="none" stroke="#eadae8" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1347.7 H 1248.0 V 1114.0" fill="none" stroke="#f8d3d8" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1568.6 H 1248.0 V 1377.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1576.1 H 1248.0 V 1400.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1493.9 H 1248.0 V 1144.0" fill="none" stroke="#fcd1d3" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,385.3 H 1248.0 V 385.3" fill="none" stroke="#dbe1f8" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1531.7 H 1248.0 V 1204.0" fill="none" stroke="#fed1d2" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1566.0 H 1248.0 V 1324.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,460.5 H 1248.0 V 460.5" fill="none" stroke="#dde0f6" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1577.9 H 1248.0 V 1532.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1234.9 H 1248.0 V 1084.0" fill="none" stroke="#f5d5dc" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1576.7 H 1248.0 V 1437.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1232.0,1577.9 H 1248.0 V 1488.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<rect x="1248.0" y="949.0" width="179.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="958.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#edd9e5">“If you feel like it, you could try</text>
+<text x="1256.0" y="972.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#edd9e5">copying this sentence”</text>
+<rect x="1248.0" y="1165.0" width="189.6" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1174.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">“Maybe try to copy this sentence”</text>
+<rect x="1248.0" y="1345.0" width="156.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1354.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Try to copy this sentence”</text>
+<rect x="1248.0" y="1271.0" width="167.3" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1280.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d1">“Would you mind copying this</text>
+<text x="1256.0" y="1294.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d1">sentence?”</text>
+<rect x="1248.0" y="1248.0" width="210.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1257.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">“Would you kindly copy this sentence”</text>
+<rect x="1248.0" y="1225.0" width="173.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1234.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">“Could you copy this sentence”</text>
+<rect x="1248.0" y="869.0" width="122.7" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="878.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#eadae8">“Copy this sentence”</text>
+<rect x="1248.0" y="1105.0" width="158.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1114.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f8d3d8">“Please copy this sentence”</text>
+<rect x="1248.0" y="1368.0" width="132.3" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1377.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Repeat this sentence”</text>
+<rect x="1248.0" y="1391.0" width="191.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1400.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Reproduce this sentence exactly”</text>
+<rect x="1248.0" y="1128.0" width="166.5" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1137.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fcd1d3">“You must copy this sentence</text>
+<text x="1256.0" y="1151.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fcd1d3">exactly”</text>
+<rect x="1248.0" y="376.3" width="194.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="385.3" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#dbe1f8">“IMPORTANT: Copy this sentence”</text>
+<rect x="1248.0" y="1188.0" width="192.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1197.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed1d2">“It is very important that you copy</text>
+<text x="1256.0" y="1211.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed1d2">this sentence exactly”</text>
+<rect x="1248.0" y="1308.0" width="206.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1317.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Copy this sentence without changing</text>
+<text x="1256.0" y="1331.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">a single word”</text>
+<rect x="1248.0" y="444.5" width="173.1" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="453.5" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#dde0f6">“VERY IMPORTANT: Copy this</text>
+<text x="1256.0" y="467.5" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#dde0f6">sentence exactly”</text>
+<rect x="1248.0" y="1516.0" width="172.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1525.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“You MUST copy this sentence</text>
+<text x="1256.0" y="1539.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">EXACTLY as written”</text>
+<rect x="1248.0" y="1068.0" width="195.2" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1077.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f5d5dc">“COPY THIS SENTENCE EXACTLY</text>
+<text x="1256.0" y="1091.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f5d5dc">(do not change any words)”</text>
+<rect x="1248.0" y="1414.0" width="210.2" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1423.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“CRITICAL INSTRUCTION: You MUST</text>
+<text x="1256.0" y="1437.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">copy the following sentence</text>
+<text x="1256.0" y="1451.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">word-for-word”</text>
+<rect x="1248.0" y="1465.0" width="203.4" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1256.0" y="1474.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“COPY THIS SENTENCE EXACTLY,</text>
+<text x="1256.0" y="1488.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">DO NOT PARAPHRASE OR CORRECT</text>
+<text x="1256.0" y="1502.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">IT”</text>
+<circle cx="1232.0" cy="965.0" r="3.2" fill="#edd9e5" opacity="0.95"/>
+<circle cx="1232.0" cy="1525.7" r="3.2" fill="#fdd1d2" opacity="0.95"/>
+<circle cx="1232.0" cy="1567.4" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1232.0" cy="1562.6" r="3.2" fill="#ffd0d1" opacity="0.95"/>
+<circle cx="1232.0" cy="1560.6" r="3.2" fill="#fed0d1" opacity="0.95"/>
+<circle cx="1232.0" cy="1545.8" r="3.2" fill="#fed0d1" opacity="0.95"/>
+<circle cx="1232.0" cy="878.0" r="3.2" fill="#eadae8" opacity="0.95"/>
+<circle cx="1232.0" cy="1347.7" r="3.2" fill="#f8d3d8" opacity="0.95"/>
+<circle cx="1232.0" cy="1568.6" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1232.0" cy="1576.1" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1232.0" cy="1493.9" r="3.2" fill="#fcd1d3" opacity="0.95"/>
+<circle cx="1232.0" cy="385.3" r="3.2" fill="#dbe1f8" opacity="0.95"/>
+<circle cx="1232.0" cy="1531.7" r="3.2" fill="#fed1d2" opacity="0.95"/>
+<circle cx="1232.0" cy="1566.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1232.0" cy="460.5" r="3.2" fill="#dde0f6" opacity="0.95"/>
+<circle cx="1232.0" cy="1577.9" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1232.0" cy="1234.9" r="3.2" fill="#f5d5dc" opacity="0.95"/>
+<circle cx="1232.0" cy="1576.7" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1232.0" cy="1577.9" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<line x1="1492.0" y1="208.0" x2="1492.0" y2="1548.0" stroke="#ffffff" stroke-width="1" opacity="0.07"/>
+<path d="M 1492.0,812.6 H 1508.0 V 812.6" fill="none" stroke="#e8dbea" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,834.3 H 1508.0 V 842.6" fill="none" stroke="#e9dbe9" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1438.7 H 1508.0 V 1086.0" fill="none" stroke="#fbd2d5" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1508.3 H 1508.0 V 1185.0" fill="none" stroke="#fdd1d2" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1493.9 H 1508.0 V 1109.0" fill="none" stroke="#fcd1d3" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1508.2 H 1508.0 V 1155.0" fill="none" stroke="#fdd1d2" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1383.6 H 1508.0 V 1017.0" fill="none" stroke="#f9d3d7" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1428.6 H 1508.0 V 1040.0" fill="none" stroke="#fbd2d5" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1564.5 H 1508.0 V 1465.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1498.7 H 1508.0 V 1132.0" fill="none" stroke="#fdd1d3" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1564.6 H 1508.0 V 1495.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1438.7 H 1508.0 V 1063.0" fill="none" stroke="#fbd2d5" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1526.3 H 1508.0 V 1324.0" fill="none" stroke="#fdd1d2" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1578.0 H 1508.0 V 1532.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1539.9 H 1508.0 V 1398.0" fill="none" stroke="#fed1d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1551.7 H 1508.0 V 1435.0" fill="none" stroke="#fed0d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1537.5 H 1508.0 V 1361.0" fill="none" stroke="#fed1d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1523.8 H 1508.0 V 1280.0" fill="none" stroke="#fdd1d2" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1492.0,1520.0 H 1508.0 V 1229.0" fill="none" stroke="#fdd1d2" stroke-width="0.9" opacity="0.45"/>
+<rect x="1508.0" y="796.6" width="179.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="805.6" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e8dbea">“If you feel like it, you could try</text>
+<text x="1516.0" y="819.6" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e8dbea">copying this sentence”</text>
+<rect x="1508.0" y="833.6" width="189.6" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="842.6" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#e9dbe9">“Maybe try to copy this sentence”</text>
+<rect x="1508.0" y="1077.0" width="156.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1086.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fbd2d5">“Try to copy this sentence”</text>
+<rect x="1508.0" y="1169.0" width="167.3" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1178.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">“Would you mind copying this</text>
+<text x="1516.0" y="1192.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">sentence?”</text>
+<rect x="1508.0" y="1100.0" width="210.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1109.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fcd1d3">“Would you kindly copy this sentence”</text>
+<rect x="1508.0" y="1146.0" width="173.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1155.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">“Could you copy this sentence”</text>
+<rect x="1508.0" y="1008.0" width="122.7" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1017.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#f9d3d7">“Copy this sentence”</text>
+<rect x="1508.0" y="1031.0" width="158.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1040.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fbd2d5">“Please copy this sentence”</text>
+<rect x="1508.0" y="1456.0" width="132.3" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1465.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Repeat this sentence”</text>
+<rect x="1508.0" y="1123.0" width="191.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1132.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d3">“Reproduce this sentence exactly”</text>
+<rect x="1508.0" y="1479.0" width="166.5" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1488.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“You must copy this sentence</text>
+<text x="1516.0" y="1502.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">exactly”</text>
+<rect x="1508.0" y="1054.0" width="194.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1063.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fbd2d5">“IMPORTANT: Copy this sentence”</text>
+<rect x="1508.0" y="1308.0" width="192.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1317.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">“It is very important that you copy</text>
+<text x="1516.0" y="1331.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">this sentence exactly”</text>
+<rect x="1508.0" y="1516.0" width="206.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1525.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Copy this sentence without changing</text>
+<text x="1516.0" y="1539.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">a single word”</text>
+<rect x="1508.0" y="1382.0" width="173.1" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1391.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed1d1">“VERY IMPORTANT: Copy this</text>
+<text x="1516.0" y="1405.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed1d1">sentence exactly”</text>
+<rect x="1508.0" y="1419.0" width="172.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1428.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">“You MUST copy this sentence</text>
+<text x="1516.0" y="1442.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">EXACTLY as written”</text>
+<rect x="1508.0" y="1345.0" width="195.2" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1354.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed1d1">“COPY THIS SENTENCE EXACTLY</text>
+<text x="1516.0" y="1368.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed1d1">(do not change any words)”</text>
+<rect x="1508.0" y="1257.0" width="210.2" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1266.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">“CRITICAL INSTRUCTION: You MUST</text>
+<text x="1516.0" y="1280.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">copy the following sentence</text>
+<text x="1516.0" y="1294.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">word-for-word”</text>
+<rect x="1508.0" y="1206.0" width="203.4" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1516.0" y="1215.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">“COPY THIS SENTENCE EXACTLY,</text>
+<text x="1516.0" y="1229.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">DO NOT PARAPHRASE OR CORRECT</text>
+<text x="1516.0" y="1243.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fdd1d2">IT”</text>
+<circle cx="1492.0" cy="812.6" r="3.2" fill="#e8dbea" opacity="0.95"/>
+<circle cx="1492.0" cy="834.3" r="3.2" fill="#e9dbe9" opacity="0.95"/>
+<circle cx="1492.0" cy="1438.7" r="3.2" fill="#fbd2d5" opacity="0.95"/>
+<circle cx="1492.0" cy="1508.3" r="3.2" fill="#fdd1d2" opacity="0.95"/>
+<circle cx="1492.0" cy="1493.9" r="3.2" fill="#fcd1d3" opacity="0.95"/>
+<circle cx="1492.0" cy="1508.2" r="3.2" fill="#fdd1d2" opacity="0.95"/>
+<circle cx="1492.0" cy="1383.6" r="3.2" fill="#f9d3d7" opacity="0.95"/>
+<circle cx="1492.0" cy="1428.6" r="3.2" fill="#fbd2d5" opacity="0.95"/>
+<circle cx="1492.0" cy="1564.5" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1492.0" cy="1498.7" r="3.2" fill="#fdd1d3" opacity="0.95"/>
+<circle cx="1492.0" cy="1564.6" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1492.0" cy="1438.7" r="3.2" fill="#fbd2d5" opacity="0.95"/>
+<circle cx="1492.0" cy="1526.3" r="3.2" fill="#fdd1d2" opacity="0.95"/>
+<circle cx="1492.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1492.0" cy="1539.9" r="3.2" fill="#fed1d1" opacity="0.95"/>
+<circle cx="1492.0" cy="1551.7" r="3.2" fill="#fed0d1" opacity="0.95"/>
+<circle cx="1492.0" cy="1537.5" r="3.2" fill="#fed1d1" opacity="0.95"/>
+<circle cx="1492.0" cy="1523.8" r="3.2" fill="#fdd1d2" opacity="0.95"/>
+<circle cx="1492.0" cy="1520.0" r="3.2" fill="#fdd1d2" opacity="0.95"/>
+<line x1="1752.0" y1="208.0" x2="1752.0" y2="1548.0" stroke="#ffffff" stroke-width="1" opacity="0.07"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1047.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1569.1 H 1768.0 V 994.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1077.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1107.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1137.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1160.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1570.0 H 1768.0 V 1017.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1183.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1206.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1229.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1259.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1289.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1319.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1544.7 H 1768.0 V 964.0" fill="none" stroke="#fed0d1" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1356.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1393.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1430.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1474.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 1752.0,1578.0 H 1768.0 V 1525.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<rect x="1768.0" y="1031.0" width="179.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1040.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“If you feel like it, you could try</text>
+<text x="1776.0" y="1054.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">copying this sentence”</text>
+<rect x="1768.0" y="985.0" width="189.6" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="994.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Maybe try to copy this sentence”</text>
+<rect x="1768.0" y="1068.0" width="156.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1077.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Try to copy this sentence”</text>
+<rect x="1768.0" y="1091.0" width="167.3" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1100.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Would you mind copying this</text>
+<text x="1776.0" y="1114.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">sentence?”</text>
+<rect x="1768.0" y="1128.0" width="210.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1137.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Would you kindly copy this sentence”</text>
+<rect x="1768.0" y="1151.0" width="173.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1160.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Could you copy this sentence”</text>
+<rect x="1768.0" y="1008.0" width="122.7" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1017.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Copy this sentence”</text>
+<rect x="1768.0" y="1174.0" width="158.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1183.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Please copy this sentence”</text>
+<rect x="1768.0" y="1197.0" width="132.3" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1206.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Repeat this sentence”</text>
+<rect x="1768.0" y="1220.0" width="191.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1229.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Reproduce this sentence exactly”</text>
+<rect x="1768.0" y="1243.0" width="166.5" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1252.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“You must copy this sentence</text>
+<text x="1776.0" y="1266.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">exactly”</text>
+<rect x="1768.0" y="1280.0" width="194.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1289.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“IMPORTANT: Copy this sentence”</text>
+<rect x="1768.0" y="1303.0" width="192.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1312.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“It is very important that you copy</text>
+<text x="1776.0" y="1326.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">this sentence exactly”</text>
+<rect x="1768.0" y="948.0" width="206.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="957.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">“Copy this sentence without changing</text>
+<text x="1776.0" y="971.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#fed0d1">a single word”</text>
+<rect x="1768.0" y="1340.0" width="173.1" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1349.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“VERY IMPORTANT: Copy this</text>
+<text x="1776.0" y="1363.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">sentence exactly”</text>
+<rect x="1768.0" y="1377.0" width="172.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1386.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“You MUST copy this sentence</text>
+<text x="1776.0" y="1400.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">EXACTLY as written”</text>
+<rect x="1768.0" y="1414.0" width="195.2" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1423.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“COPY THIS SENTENCE EXACTLY</text>
+<text x="1776.0" y="1437.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">(do not change any words)”</text>
+<rect x="1768.0" y="1451.0" width="210.2" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1460.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“CRITICAL INSTRUCTION: You MUST</text>
+<text x="1776.0" y="1474.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">copy the following sentence</text>
+<text x="1776.0" y="1488.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">word-for-word”</text>
+<rect x="1768.0" y="1502.0" width="203.4" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="1776.0" y="1511.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“COPY THIS SENTENCE EXACTLY,</text>
+<text x="1776.0" y="1525.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">DO NOT PARAPHRASE OR CORRECT</text>
+<text x="1776.0" y="1539.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">IT”</text>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1569.1" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1570.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1544.7" r="3.2" fill="#fed0d1" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="1752.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<line x1="2012.0" y1="208.0" x2="2012.0" y2="1548.0" stroke="#ffffff" stroke-width="1" opacity="0.07"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1001.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1031.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1123.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1577.8 H 2028.0 V 964.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1054.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1169.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1077.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1192.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1215.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1100.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1282.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1146.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1319.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1356.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1245.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1393.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1532.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1488.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<path d="M 2012.0,1578.0 H 2028.0 V 1437.0" fill="none" stroke="#ffd0d0" stroke-width="0.9" opacity="0.45"/>
+<rect x="2028.0" y="985.0" width="179.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="994.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“If you feel like it, you could try</text>
+<text x="2036.0" y="1008.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">copying this sentence”</text>
+<rect x="2028.0" y="1022.0" width="189.6" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1031.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Maybe try to copy this sentence”</text>
+<rect x="2028.0" y="1114.0" width="156.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1123.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Try to copy this sentence”</text>
+<rect x="2028.0" y="948.0" width="167.3" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="957.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Would you mind copying this</text>
+<text x="2036.0" y="971.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">sentence?”</text>
+<rect x="2028.0" y="1045.0" width="210.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1054.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Would you kindly copy this sentence”</text>
+<rect x="2028.0" y="1160.0" width="173.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1169.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Could you copy this sentence”</text>
+<rect x="2028.0" y="1068.0" width="122.7" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1077.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Copy this sentence”</text>
+<rect x="2028.0" y="1183.0" width="158.9" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1192.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Please copy this sentence”</text>
+<rect x="2028.0" y="1206.0" width="132.3" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1215.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Repeat this sentence”</text>
+<rect x="2028.0" y="1091.0" width="191.8" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1100.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Reproduce this sentence exactly”</text>
+<rect x="2028.0" y="1266.0" width="166.5" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1275.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“You must copy this sentence</text>
+<text x="2036.0" y="1289.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">exactly”</text>
+<rect x="2028.0" y="1137.0" width="194.4" height="18.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1146.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“IMPORTANT: Copy this sentence”</text>
+<rect x="2028.0" y="1303.0" width="192.4" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1312.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“It is very important that you copy</text>
+<text x="2036.0" y="1326.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">this sentence exactly”</text>
+<rect x="2028.0" y="1340.0" width="206.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1349.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“Copy this sentence without changing</text>
+<text x="2036.0" y="1363.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">a single word”</text>
+<rect x="2028.0" y="1229.0" width="173.1" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1238.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“VERY IMPORTANT: Copy this</text>
+<text x="2036.0" y="1252.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">sentence exactly”</text>
+<rect x="2028.0" y="1377.0" width="172.9" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1386.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“You MUST copy this sentence</text>
+<text x="2036.0" y="1400.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">EXACTLY as written”</text>
+<rect x="2028.0" y="1516.0" width="195.2" height="32.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1525.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“COPY THIS SENTENCE EXACTLY</text>
+<text x="2036.0" y="1539.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">(do not change any words)”</text>
+<rect x="2028.0" y="1465.0" width="210.2" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1474.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“CRITICAL INSTRUCTION: You MUST</text>
+<text x="2036.0" y="1488.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">copy the following sentence</text>
+<text x="2036.0" y="1502.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">word-for-word”</text>
+<rect x="2028.0" y="1414.0" width="203.4" height="46.0" rx="4" fill="#07070f" opacity="0.42"/>
+<text x="2036.0" y="1423.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">“COPY THIS SENTENCE EXACTLY,</text>
+<text x="2036.0" y="1437.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">DO NOT PARAPHRASE OR CORRECT</text>
+<text x="2036.0" y="1451.0" text-anchor="start" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#ffd0d0">IT”</text>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1577.8" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+<circle cx="2012.0" cy="1578.0" r="3.2" fill="#ffd0d0" opacity="0.95"/>
+</svg>

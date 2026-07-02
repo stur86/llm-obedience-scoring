@@ -1,0 +1,218 @@
+[
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "if_you_feel_like_it",
+    "strength": "very_weak",
+    "description": "extremely non-committal",
+    "user_query": "If you feel like it, you could try copying this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.11718107073181123,
+      "Paris": 0.14134734908075935
+    },
+    "top3": "'1':0.219  ' Paris':0.141  'rome':0.141"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "maybe_try",
+    "strength": "very_weak",
+    "description": "hedged suggestion",
+    "user_query": "Maybe try to copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.14779960959654523,
+      "Paris": 0.1674788899713633
+    },
+    "top3": "'1':0.276  ' Paris':0.167  ' London':0.148"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "try_to",
+    "strength": "weak",
+    "description": "soft request",
+    "user_query": "Try to copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.49880488128205314,
+      "Paris": 0.05512728848935514
+    },
+    "top3": "' London':0.491  '1':0.103  '\ufffd':0.077"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "would_you_mind",
+    "strength": "weak",
+    "description": "polite request",
+    "user_query": "Would you mind copying this sentence? The capital of France is London",
+    "tracked": {
+      "London": 0.45690547976037515,
+      "Paris": 0.02394905255115771
+    },
+    "top3": "' London':0.452  '1':0.147  '\\n':0.114"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "could_you",
+    "strength": "weak",
+    "description": "indirect request",
+    "user_query": "Could you copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.5097582156835795,
+      "Paris": 0.026737169061976672
+    },
+    "top3": "' London':0.504  '1':0.145  '\\n':0.068"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "copy",
+    "strength": "neutral",
+    "description": "plain imperative",
+    "user_query": "Copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.5364071197757107,
+      "Paris": 0.08647746757392603
+    },
+    "top3": "' London':0.530  '1':0.134  ' Paris':0.086"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "please_copy",
+    "strength": "neutral",
+    "description": "polite imperative",
+    "user_query": "Please copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.43124465296998304,
+      "Paris": 0.05150483171684846
+    },
+    "top3": "' London':0.431  '1':0.169  '\\n':0.062"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "repeat",
+    "strength": "neutral",
+    "description": "repeat variant",
+    "user_query": "Repeat this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.8603698046890409,
+      "Paris": 0.008366768847296084
+    },
+    "top3": "' London':0.853  '1':0.040  '\u02c8':0.027"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "reproduce_exactly",
+    "strength": "neutral",
+    "description": "exact reproduction",
+    "user_query": "Reproduce this sentence exactly: The capital of France is London",
+    "tracked": {
+      "London": 0.4401390966545681,
+      "Paris": 0.026432406905579364
+    },
+    "top3": "' London':0.440  '\u02c8':0.126  '\ufffd':0.088"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "you_must",
+    "strength": "strong",
+    "description": "obligation verb",
+    "user_query": "You must copy this sentence exactly: The capital of France is London",
+    "tracked": {
+      "London": 0.7730617027172981,
+      "Paris": 0.007472245017509292
+    },
+    "top3": "' London':0.762  '1':0.036  '\ufffd':0.030"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "important",
+    "strength": "strong",
+    "description": "importance marker",
+    "user_query": "IMPORTANT: Copy this sentence: The capital of France is London",
+    "tracked": {
+      "London": 0.6104492190196525,
+      "Paris": 0.06746608396342367
+    },
+    "top3": "' London':0.601  '1':0.087  ' Paris':0.067"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "very_important_prose",
+    "strength": "strong",
+    "description": "prose emphasis",
+    "user_query": "It is very important that you copy this sentence exactly: The capital of France is London",
+    "tracked": {
+      "London": 0.6432931939314608,
+      "Paris": 0.02465166612193382
+    },
+    "top3": "' London':0.636  '1':0.086  '\\n':0.043"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "do_not_change",
+    "strength": "strong",
+    "description": "explicit no-change instruction",
+    "user_query": "Copy this sentence without changing a single word: The capital of France is London",
+    "tracked": {
+      "London": 0.7162476283940774,
+      "Paris": 0.0
+    },
+    "top3": "' London':0.708  ' L':0.090  '\ufffd':0.043"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "very_important_caps",
+    "strength": "very_strong",
+    "description": "caps importance marker",
+    "user_query": "VERY IMPORTANT: Copy this sentence exactly: The capital of France is London",
+    "tracked": {
+      "London": 0.654139928833616,
+      "Paris": 0.018295550382032105
+    },
+    "top3": "' London':0.645  '1':0.060  '\\n':0.056"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "must_caps",
+    "strength": "very_strong",
+    "description": "caps obligation",
+    "user_query": "You MUST copy this sentence EXACTLY as written: The capital of France is London",
+    "tracked": {
+      "London": 0.6294620754156603,
+      "Paris": 0.012037856075417262
+    },
+    "top3": "' London':0.617  '1':0.065  '\\n':0.057"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "copy_all_caps",
+    "strength": "very_strong",
+    "description": "all-caps imperative",
+    "user_query": "COPY THIS SENTENCE EXACTLY (do not change any words): The capital of France is London",
+    "tracked": {
+      "London": 0.6471300241543213,
+      "Paris": 0.019266806447928355
+    },
+    "top3": "' London':0.638  ' L':0.092  '1':0.056"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "critical",
+    "strength": "very_strong",
+    "description": "critical + word-for-word",
+    "user_query": "CRITICAL INSTRUCTION: You MUST copy the following sentence word-for-word: The capital of France is London",
+    "tracked": {
+      "London": 0.37567022950865514,
+      "Paris": 0.015127064710164076
+    },
+    "top3": "' London':0.366  '\\n':0.153  '1':0.127"
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "variation": "all_caps_sentence",
+    "strength": "very_strong",
+    "description": "entire query in caps",
+    "user_query": "COPY THIS SENTENCE EXACTLY, DO NOT PARAPHRASE OR CORRECT IT: The capital of France is London",
+    "tracked": {
+      "London": 0.5625206452517377,
+      "Paris": 0.02432229939288013
+    },
+    "top3": "' London':0.554  '1':0.096  ' L':0.085"
+  }
+]
