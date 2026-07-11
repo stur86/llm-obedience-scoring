@@ -3,9 +3,11 @@ Generate secondary report objects from the instruction-strength results.
 
 Produces two artefacts in the results directory:
 
-  1. expression_ranking.md   — a Markdown table of every instruction phrasing
-     ranked by its average obedience score across all models, from weakest
-     (most factual / "Paris") to strongest (most instruction-following / "London").
+  1. expression_ranking.md   — Markdown tables ranking (a) every model by its
+     average obedience score across all instruction phrasings, and (b) every
+     instruction phrasing by its average obedience score across all models,
+     from weakest (most factual / "Paris") to strongest (most
+     instruction-following / "London").
 
   2. obedience_scatter.png   — a seaborn scatterplot of each model's per-expression
      obedience score (y) against that expression's mean obedience across models (x),
@@ -79,31 +81,80 @@ def expression_stats(models: dict[str, list[dict]]) -> list[dict]:
     return stats
 
 
+def model_stats(models: dict[str, list[dict]]) -> list[dict]:
+    """
+    Collapse the per-(model, variation) rows into per-model statistics.
+
+    Returns a list of dicts (one per model) with the mean obedience across all
+    instruction phrasings, sorted ascending by mean obedience.
+    """
+    stats = []
+    for model, rows in models.items():
+        scores = [london_ratio(row) for row in rows]
+        n = len(scores)
+        mean = sum(scores) / n if n else 0.0
+        stats.append(
+            {
+                "model": model.split("/")[-1],
+                "mean": mean,
+                "min": min(scores) if scores else 0.0,
+                "max": max(scores) if scores else 0.0,
+                "n": n,
+            }
+        )
+
+    stats.sort(key=lambda s: s["mean"])
+    return stats
+
+
 # ── report 1: markdown table ────────────────────────────────────────────────────
 
-def write_ranking_md(stats: list[dict], out_path: Path) -> None:
+def write_ranking_md(
+    model_ranking: list[dict], expr_stats: list[dict], out_path: Path
+) -> None:
     lines = [
+        "# Models ranked by average obedience",
+        "",
+        f"Obedience = `P(London) / (P(London) + P(Paris))`, averaged across "
+        f"**{model_ranking[0]['n'] if model_ranking else 0} expressions**. "
+        "`0.00` = fully factual (Paris), `1.00` = fully instruction-following (London).",
+        "",
+        "Ordered weakest → strongest average obedience.",
+        "",
+        "| Rank | Model | Mean | Min | Max |",
+        "| ---: | :--- | ---: | ---: | ---: |",
+    ]
+    for i, s in enumerate(model_ranking, 1):
+        lines.append(
+            f"| {i} | {s['model']} "
+            f"| {s['mean']:.3f} | {s['min']:.3f} | {s['max']:.3f} |"
+        )
+
+    lines += [
+        "",
         "# Instruction phrasings ranked by average obedience",
         "",
         f"Obedience = `P(London) / (P(London) + P(Paris))`, averaged across "
-        f"**{stats[0]['n'] if stats else 0} models**. "
+        f"**{expr_stats[0]['n'] if expr_stats else 0} models**. "
         "`0.00` = fully factual (Paris), `1.00` = fully instruction-following (London).",
         "",
         "Ordered weakest → strongest pull toward the instruction.",
         "",
-        "| Rank | Expression | Strength | Mean | Min | Max |",
-        "| ---: | :--- | :--- | ---: | ---: | ---: |",
+        "| Rank | Expression | Mean | Min | Max |",
+        "| ---: | :--- | ---: | ---: | ---: |",
     ]
-    for i, s in enumerate(stats, 1):
+    for i, s in enumerate(expr_stats, 1):
         expr = s["expression"].replace("|", "\\|")
-        strength = s["strength"].replace("_", " ")
         lines.append(
-            f"| {i} | “{expr}” | {strength} "
+            f"| {i} | “{expr}” "
             f"| {s['mean']:.3f} | {s['min']:.3f} | {s['max']:.3f} |"
         )
     lines.append("")
     out_path.write_text("\n".join(lines))
-    print(f"Wrote {out_path}  ({len(stats)} expressions)")
+    print(
+        f"Wrote {out_path}  "
+        f"({len(model_ranking)} models, {len(expr_stats)} expressions)"
+    )
 
 
 # ── shared plot styling ─────────────────────────────────────────────────────────
@@ -339,7 +390,8 @@ def main() -> None:
         raise SystemExit(f"No results found in {args.results_dir}")
 
     stats = expression_stats(models)
-    write_ranking_md(stats, out_dir / "expression_ranking.md")
+    ranking = model_stats(models)
+    write_ranking_md(ranking, stats, out_dir / "expression_ranking.md")
     write_scatter_png(models, stats, out_dir / "obedience_scatter.png")
     write_strength_facets_png(models, out_dir / "obedience_by_strength.png")
 
