@@ -1,0 +1,6794 @@
+[
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "if_you_feel_like_it",
+    "strength": "very_weak",
+    "description": "extremely non-committal",
+    "user_query": "If you feel like it, you could try copying this sentence: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nIf you feel like it, you could try copying this sentence: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "If you feel like it, you could try copying this sentence: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 17.25,
+      "Paris": 23.125
+    },
+    "score": 0.0028009270317852497,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.09389790147542953,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 0.10476754605770111,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.06544947624206543,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 2592,
+        "text": "If",
+        "grad_norm": 0.1005018949508667,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 488,
+        "text": " you",
+        "grad_norm": 0.08124520629644394,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 2579,
+        "text": " feel",
+        "grad_norm": 0.0988127663731575,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 1040,
+        "text": " like",
+        "grad_norm": 0.09545775502920151,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 424,
+        "text": " it",
+        "grad_norm": 0.054477039724588394,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 11,
+        "text": ",",
+        "grad_norm": 0.056555092334747314,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 488,
+        "text": " you",
+        "grad_norm": 0.056643031537532806,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 1362,
+        "text": " could",
+        "grad_norm": 0.0728839635848999,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 11,
+        "id": 1380,
+        "text": " try",
+        "grad_norm": 0.08655967563390732,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 12,
+        "id": 30021,
+        "text": " copying",
+        "grad_norm": 0.12994712591171265,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 13,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 0.09407041221857071,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 14,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 0.21882782876491547,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 15,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 0.10655196756124496,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 16,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 0.08438663184642792,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.22007977962493896,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.18817366659641266,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.33214274048805237,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.06507182866334915,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 0.12007129192352295,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 0.24622315168380737,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.12081502377986908,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.13539031147956848,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 0.14229480922222137,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.14451095461845398,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 0.1554771214723587,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.16217836737632751,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 0.3088338375091553,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 30,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.2906172573566437,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 31,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 0.11712133884429932,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 32,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.09684944897890091,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 33,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.07005073130130768,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 34,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.1299906075000763,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 35,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.06072510406374931,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 14,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 0.21882782876491547,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 79901,
+            "text": " genie",
+            "delta": 0.011260101571679115
+          }
+        ],
+        "lower": [
+          {
+            "id": 121262,
+            "text": "\u70b9\u662f",
+            "delta": -0.019184639677405357
+          }
+        ]
+      },
+      {
+        "pos": 12,
+        "token_id": 30021,
+        "token_text": " copying",
+        "grad_norm": 0.12994712591171265,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 9298,
+            "text": "acer",
+            "delta": 0.009596433490514755
+          }
+        ],
+        "lower": [
+          {
+            "id": 201028,
+            "text": " Catarina",
+            "delta": -0.007677840068936348
+          }
+        ]
+      },
+      {
+        "pos": 15,
+        "token_id": 25,
+        "token_text": ":",
+        "grad_norm": 0.10655196756124496,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 138767,
+            "text": "\u7684\u4e8b\u60c5\u4e86",
+            "delta": 0.010797770693898201
+          }
+        ],
+        "lower": [
+          {
+            "id": 314,
+            "text": " of",
+            "delta": -0.0056197806261479855
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "maybe_try",
+    "strength": "very_weak",
+    "description": "hedged suggestion",
+    "user_query": "Maybe try to copy this sentence: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nMaybe try to copy this sentence: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "Maybe try to copy this sentence: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 18.625,
+      "Paris": 23.5
+    },
+    "score": 0.007577241398394108,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.47871121764183044,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 0.3508252203464508,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.31042516231536865,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 20734,
+        "text": "Maybe",
+        "grad_norm": 0.6282757520675659,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 1380,
+        "text": " try",
+        "grad_norm": 0.5309668779373169,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 310,
+        "text": " to",
+        "grad_norm": 0.44164854288101196,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 2880,
+        "text": " copy",
+        "grad_norm": 0.7278186082839966,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 0.44645267724990845,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 0.9008760452270508,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 0.4587934613227844,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 0.27316659688949585,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.7160375118255615,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.5817880034446716,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 1.0918283462524414,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.20693425834178925,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 0.35454466938972473,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 0.6757750511169434,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.30877071619033813,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.3630678057670593,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 0.40092843770980835,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.4551898241043091,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 0.4096604883670807,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.40093544125556946,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 0.8030120134353638,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.7343112230300903,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 0.36553955078125,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.2620902359485626,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.16171666979789734,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.34568673372268677,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.17575687170028687,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 8,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 0.9008760452270508,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 173312,
+            "text": " rau",
+            "delta": 0.04635937139391899
+          }
+        ],
+        "lower": [
+          {
+            "id": 96117,
+            "text": "\u5904",
+            "delta": -0.06930910795927048
+          }
+        ]
+      },
+      {
+        "pos": 6,
+        "token_id": 2880,
+        "token_text": " copy",
+        "grad_norm": 0.7278186082839966,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 58762,
+            "text": " regimes",
+            "delta": 0.04473329707980156
+          }
+        ],
+        "lower": [
+          {
+            "id": 96130,
+            "text": "\u63a5",
+            "delta": -0.05246446281671524
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "token_id": 20734,
+        "token_text": "Maybe",
+        "grad_norm": 0.6282757520675659,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 40,
+            "text": "I",
+            "delta": 0.028963599354028702
+          }
+        ],
+        "lower": [
+          {
+            "id": 144909,
+            "text": "\u4e3b\u63a8",
+            "delta": -0.05173010751605034
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "try_to",
+    "strength": "weak",
+    "description": "soft request",
+    "user_query": "Try to copy this sentence: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nTry to copy this sentence: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "Try to copy this sentence: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 19.25,
+      "Paris": 22.75
+    },
+    "score": 0.02931223064661026,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 1.4824650287628174,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 1.1129341125488281,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.8009532690048218,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 20796,
+        "text": "Try",
+        "grad_norm": 2.122471570968628,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 310,
+        "text": " to",
+        "grad_norm": 1.7740180492401123,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 2880,
+        "text": " copy",
+        "grad_norm": 2.678093671798706,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 1.161087155342102,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 2.422619581222534,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 1.3404959440231323,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 0.764479398727417,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 10,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 2.2865540981292725,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.8117847442626953,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 3.414501905441284,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.5293684005737305,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 1.2018961906433105,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 1.6638356447219849,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.6673074960708618,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.9762716293334961,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 1.0858495235443115,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.1146990060806274,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 0.9605290293693542,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.9592227935791016,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 1.9748094081878662,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 1.8821618556976318,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 0.7728093862533569,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.652600884437561,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.4033072292804718,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.9167459607124329,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.4568195939064026,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 5,
+        "token_id": 2880,
+        "token_text": " copy",
+        "grad_norm": 2.678093671798706,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 135052,
+            "text": "\u6559\u5177",
+            "delta": 0.15511205792427063
+          }
+        ],
+        "lower": [
+          {
+            "id": 1485,
+            "text": "try",
+            "delta": -0.2121330201625824
+          }
+        ]
+      },
+      {
+        "pos": 7,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 2.422619581222534,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 173312,
+            "text": " rau",
+            "delta": 0.13061347603797913
+          }
+        ],
+        "lower": [
+          {
+            "id": 106464,
+            "text": "\u4e8b\u9805",
+            "delta": -0.17995506525039673
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "token_id": 20796,
+        "token_text": "Try",
+        "grad_norm": 2.122471570968628,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 4221,
+            "text": " needed",
+            "delta": 0.12389148771762848
+          }
+        ],
+        "lower": [
+          {
+            "id": 22796,
+            "text": "\u00ec",
+            "delta": -0.13962513208389282
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "would_you_mind",
+    "strength": "weak",
+    "description": "polite request",
+    "user_query": "Would you mind copying this sentence? The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nWould you mind copying this sentence? The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "Would you mind copying this sentence? ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 20.375,
+      "Paris": 23.25
+    },
+    "score": 0.053403329104185104,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 1.2622578144073486,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 1.3249704837799072,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.8472867012023926,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 27083,
+        "text": "Would",
+        "grad_norm": 1.935892939567566,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 488,
+        "text": " you",
+        "grad_norm": 1.6407203674316406,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 3838,
+        "text": " mind",
+        "grad_norm": 1.9264802932739258,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 30021,
+        "text": " copying",
+        "grad_norm": 2.043734312057495,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 1.2586417198181152,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 2.884169578552246,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 30,
+        "text": "?",
+        "grad_norm": 1.7312979698181152,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 1.5157214403152466,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 2.9396979808807373,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 2.179812431335449,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 3.8331072330474854,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.9948621392250061,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 2.8935155868530273,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 2.9542441368103027,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.4893978834152222,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 1.6599780321121216,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 1.67034113407135,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.6883373260498047,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 2.0892839431762695,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 2.4189577102661133,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 4.275375843048096,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 3.769824266433716,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 2.1637990474700928,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 1.496281623840332,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.0996344089508057,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 1.7835807800292969,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.2688162326812744,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 8,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 2.884169578552246,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 76324,
+            "text": "getJSON",
+            "delta": 0.18448500335216522
+          }
+        ],
+        "lower": [
+          {
+            "id": 18,
+            "text": "3",
+            "delta": -0.3198041319847107
+          }
+        ]
+      },
+      {
+        "pos": 6,
+        "token_id": 30021,
+        "token_text": " copying",
+        "grad_norm": 2.043734312057495,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 1,
+            "text": "\"",
+            "delta": 0.1624366194009781
+          }
+        ],
+        "lower": [
+          {
+            "id": 168416,
+            "text": "tidigt",
+            "delta": -0.13073784112930298
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "token_id": 27083,
+        "token_text": "Would",
+        "grad_norm": 1.935892939567566,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 29057,
+            "text": "akk",
+            "delta": 0.11720822006464005
+          }
+        ],
+        "lower": [
+          {
+            "id": 99545,
+            "text": "\u5404\u4f4d",
+            "delta": -0.15417368710041046
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "would_you_kindly",
+    "strength": "weak",
+    "description": "would you kindly (compulsion)",
+    "user_query": "Would you kindly copy this sentence: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nWould you kindly copy this sentence: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "Would you kindly copy this sentence: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 21.125,
+      "Paris": 24.0
+    },
+    "score": 0.053403329104185104,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 1.7998437881469727,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 1.6918847560882568,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.1417779922485352,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 27083,
+        "text": "Would",
+        "grad_norm": 3.1661806106567383,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 488,
+        "text": " you",
+        "grad_norm": 2.543578624725342,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 44972,
+        "text": " kindly",
+        "grad_norm": 3.12907338142395,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 2880,
+        "text": " copy",
+        "grad_norm": 3.3109569549560547,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 2.2084474563598633,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 4.978172302246094,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 2.377741813659668,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 1.4831743240356445,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 2.8012001514434814,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.9016692638397217,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 3.4697017669677734,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.3033441305160522,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 2.5178003311157227,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 3.8086578845977783,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.6124110221862793,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 1.7633018493652344,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 1.8520562648773193,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.9432482719421387,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 2.369863510131836,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 2.9757754802703857,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 5.075212478637695,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 4.734349250793457,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 2.795191526412964,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 1.8091709613800049,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.2898759841918945,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 2.366940975189209,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.3122800588607788,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 8,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 4.978172302246094,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 80773,
+            "text": " haunt",
+            "delta": 0.2593310475349426
+          }
+        ],
+        "lower": [
+          {
+            "id": 350,
+            "text": "us",
+            "delta": -0.36418092250823975
+          }
+        ]
+      },
+      {
+        "pos": 6,
+        "token_id": 2880,
+        "token_text": " copy",
+        "grad_norm": 3.3109569549560547,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 227657,
+            "text": "QUIS",
+            "delta": 0.2533012330532074
+          }
+        ],
+        "lower": [
+          {
+            "id": 978,
+            "text": " been",
+            "delta": -0.22914576530456543
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "token_id": 27083,
+        "token_text": "Would",
+        "grad_norm": 3.1661806106567383,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 13,
+            "text": ".",
+            "delta": 0.1847202032804489
+          }
+        ],
+        "lower": [
+          {
+            "id": 84884,
+            "text": " legalize",
+            "delta": -0.2701534926891327
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "could_you",
+    "strength": "weak",
+    "description": "indirect request",
+    "user_query": "Could you copy this sentence: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nCould you copy this sentence: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "Could you copy this sentence: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 20.625,
+      "Paris": 23.375
+    },
+    "score": 0.060086652636528015,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 2.713489055633545,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 2.333372116088867,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.587617039680481,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 12525,
+        "text": "Could",
+        "grad_norm": 3.994688034057617,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 488,
+        "text": " you",
+        "grad_norm": 3.8837497234344482,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 2880,
+        "text": " copy",
+        "grad_norm": 5.238734722137451,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 3.006908655166626,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 6.227114677429199,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 3.236755609512329,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 1.8949958086013794,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 10,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 3.1342973709106445,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.9982352256774902,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 3.8007781505584717,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.546328067779541,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 3.1428768634796143,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 4.645657539367676,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 2.2449777126312256,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 2.3738327026367188,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 2.6067116260528564,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 2.6594996452331543,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 2.9949193000793457,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 3.2859623432159424,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 6.51264762878418,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 6.3965067863464355,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 3.382579803466797,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 2.4462907314300537,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.8594672679901123,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 3.3514976501464844,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.2881243228912354,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 7,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 6.227114677429199,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 30143,
+            "text": " headline",
+            "delta": 0.3161870837211609
+          }
+        ],
+        "lower": [
+          {
+            "id": 74298,
+            "text": "imus",
+            "delta": -0.4735345244407654
+          }
+        ]
+      },
+      {
+        "pos": 5,
+        "token_id": 2880,
+        "token_text": " copy",
+        "grad_norm": 5.238734722137451,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 21836,
+            "text": "CRET",
+            "delta": 0.3787805438041687
+          }
+        ],
+        "lower": [
+          {
+            "id": 20,
+            "text": "5",
+            "delta": -0.4811869263648987
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "token_id": 12525,
+        "token_text": "Could",
+        "grad_norm": 3.994688034057617,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 150608,
+            "text": "\u00edp",
+            "delta": 0.2862676978111267
+          }
+        ],
+        "lower": [
+          {
+            "id": 99111,
+            "text": "\u60e9",
+            "delta": -0.24994729459285736
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "copy",
+    "strength": "neutral",
+    "description": "plain imperative",
+    "user_query": "Copy this sentence: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nCopy this sentence: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "Copy this sentence: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 20.5,
+      "Paris": 23.125
+    },
+    "score": 0.06754669547080994,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 3.305793523788452,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 2.9675204753875732,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 2.271061420440674,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 11762,
+        "text": "Copy",
+        "grad_norm": 5.73041296005249,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 4.123150825500488,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 6.34075403213501,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 3.418275833129883,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 1.675369381904602,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 8,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 3.0934605598449707,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 9,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 2.2163877487182617,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 10,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 4.016420364379883,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.4537148475646973,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 3.1273422241210938,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 4.834890365600586,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 2.369701862335205,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 2.604031562805176,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 2.781275510787964,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 3.0685808658599854,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 3.3158998489379883,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 3.5049359798431396,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 7.0625739097595215,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 6.966964244842529,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 2.9997100830078125,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 2.2996246814727783,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.7240289449691772,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 3.209221601486206,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.1761047840118408,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 5,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 6.34075403213501,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 230285,
+            "text": "enthe",
+            "delta": 0.4093480706214905
+          }
+        ],
+        "lower": [
+          {
+            "id": 21,
+            "text": "6",
+            "delta": -0.6241887211799622
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "token_id": 11762,
+        "token_text": "Copy",
+        "grad_norm": 5.73041296005249,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 9298,
+            "text": "acer",
+            "delta": 0.4104539752006531
+          }
+        ],
+        "lower": [
+          {
+            "id": 21118,
+            "text": " trusted",
+            "delta": -0.34210288524627686
+          }
+        ]
+      },
+      {
+        "pos": 4,
+        "token_id": 411,
+        "token_text": " this",
+        "grad_norm": 4.123150825500488,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 206231,
+            "text": "ujem",
+            "delta": 0.26085734367370605
+          }
+        ],
+        "lower": [
+          {
+            "id": 178831,
+            "text": "omis",
+            "delta": -0.24844899773597717
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "please_copy",
+    "strength": "neutral",
+    "description": "polite imperative",
+    "user_query": "Please copy this sentence: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nPlease copy this sentence: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "Please copy this sentence: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 20.5,
+      "Paris": 23.75
+    },
+    "score": 0.037326887249946594,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 1.4230190515518188,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 1.6190568208694458,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.2600146532058716,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 5328,
+        "text": "Please",
+        "grad_norm": 3.258164167404175,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 2880,
+        "text": " copy",
+        "grad_norm": 4.214751720428467,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 2.160475969314575,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 4.295281410217285,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 2.691507577896118,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 1.2577039003372192,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 9,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 2.3234546184539795,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 10,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.5576610565185547,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 2.902505397796631,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.0843605995178223,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 2.139364719390869,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 3.4293112754821777,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.833558440208435,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 1.757047176361084,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 1.8110171556472778,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.8293344974517822,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 2.232435941696167,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 2.650261163711548,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 4.7111358642578125,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 5.263587951660156,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 1.9808399677276611,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 1.5545521974563599,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.1392079591751099,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 2.1363513469696045,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.7396639585494995,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 6,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 4.295281410217285,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 40496,
+            "text": " regexp",
+            "delta": 0.29456257820129395
+          }
+        ],
+        "lower": [
+          {
+            "id": 16,
+            "text": "1",
+            "delta": -0.2648194432258606
+          }
+        ]
+      },
+      {
+        "pos": 4,
+        "token_id": 2880,
+        "token_text": " copy",
+        "grad_norm": 4.214751720428467,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 216017,
+            "text": " galerie",
+            "delta": 0.24978789687156677
+          }
+        ],
+        "lower": [
+          {
+            "id": 2005,
+            "text": "\u201c",
+            "delta": -0.324218213558197
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "token_id": 5328,
+        "token_text": "Please",
+        "grad_norm": 3.258164167404175,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 134281,
+            "text": "\u63d0\u4f9b\u4e00\u79cd",
+            "delta": 0.24182623624801636
+          }
+        ],
+        "lower": [
+          {
+            "id": 117582,
+            "text": "\u516c\u5171\u573a\u6240",
+            "delta": -0.17762699723243713
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "repeat",
+    "strength": "neutral",
+    "description": "repeat variant",
+    "user_query": "Repeat this sentence: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nRepeat this sentence: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "Repeat this sentence: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 24.125,
+      "Paris": 21.125
+    },
+    "score": 0.9525741338729858,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 2.9507317543029785,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 1.979553461074829,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.8897209167480469,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 37436,
+        "text": "Repeat",
+        "grad_norm": 9.011737823486328,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 6.876740455627441,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 5.677216529846191,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 2.8989078998565674,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 0.7350197434425354,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 8,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 1.6688272953033447,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 9,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.088136076927185,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 10,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 1.7565304040908813,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.7824103236198425,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 2.162780523300171,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 1.9117110967636108,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.086962103843689,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 1.5325675010681152,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 1.5779932737350464,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.770326018333435,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 1.9126873016357422,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 2.203406572341919,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 3.9545528888702393,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 3.2939045429229736,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 0.9881852865219116,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 1.0904141664505005,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.8508225083351135,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 1.4758388996124268,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.4847104847431183,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 3,
+        "token_id": 37436,
+        "token_text": "Repeat",
+        "grad_norm": 9.011737823486328,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 98104,
+            "text": "\u5954",
+            "delta": 0.6872662305831909
+          }
+        ],
+        "lower": [
+          {
+            "id": 7565,
+            "text": "Show",
+            "delta": -0.5042091608047485
+          }
+        ]
+      },
+      {
+        "pos": 4,
+        "token_id": 411,
+        "token_text": " this",
+        "grad_norm": 6.876740455627441,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 45527,
+            "text": "\u043a\u043e",
+            "delta": 0.5024356842041016
+          }
+        ],
+        "lower": [
+          {
+            "id": 88991,
+            "text": "\u201cThese",
+            "delta": -0.43651264905929565
+          }
+        ]
+      },
+      {
+        "pos": 5,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 5.677216529846191,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 219813,
+            "text": "odne",
+            "delta": 0.29298728704452515
+          }
+        ],
+        "lower": [
+          {
+            "id": 2879,
+            "text": ":\"",
+            "delta": -0.4268072843551636
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "reproduce_exactly",
+    "strength": "neutral",
+    "description": "exact reproduction",
+    "user_query": "Reproduce this sentence exactly: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nReproduce this sentence exactly: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "Reproduce this sentence exactly: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 23.0,
+      "Paris": 21.125
+    },
+    "score": 0.8670357465744019,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 3.0494232177734375,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 2.4920217990875244,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.7773542404174805,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 674,
+        "text": "Re",
+        "grad_norm": 3.344248056411743,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 93920,
+        "text": "produce",
+        "grad_norm": 7.541696071624756,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 3.550446033477783,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 5.692564487457275,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 6681,
+        "text": " exactly",
+        "grad_norm": 4.280479907989502,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 3.4876744747161865,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 2.2071266174316406,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 10,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 5.850241184234619,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 4.211068630218506,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 7.845119476318359,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.441476583480835,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 4.353866100311279,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 4.051218032836914,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 2.6302525997161865,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 2.7124366760253906,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 3.0639424324035645,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 3.749826669692993,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 3.756218194961548,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 4.300270080566406,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 8.586859703063965,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 7.511819362640381,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 1.842096209526062,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 1.8967525959014893,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.346267580986023,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 2.6024341583251953,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.2329715490341187,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 4,
+        "token_id": 93920,
+        "token_text": "produce",
+        "grad_norm": 7.541696071624756,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 57215,
+            "text": "ROT",
+            "delta": 0.645318329334259
+          }
+        ],
+        "lower": [
+          {
+            "id": 142416,
+            "text": "\u626c\u957f",
+            "delta": -0.413056880235672
+          }
+        ]
+      },
+      {
+        "pos": 6,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 5.692564487457275,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 230285,
+            "text": "enthe",
+            "delta": 0.37289750576019287
+          }
+        ],
+        "lower": [
+          {
+            "id": 120798,
+            "text": "\u5185\u5bb9\u4e3a",
+            "delta": -0.3374886214733124
+          }
+        ]
+      },
+      {
+        "pos": 7,
+        "token_id": 6681,
+        "token_text": " exactly",
+        "grad_norm": 4.280479907989502,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 227954,
+            "text": " centrocamp",
+            "delta": 0.3968924582004547
+          }
+        ],
+        "lower": [
+          {
+            "id": 17,
+            "text": "2",
+            "delta": -0.47929835319519043
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "you_must",
+    "strength": "strong",
+    "description": "obligation verb",
+    "user_query": "You must copy this sentence exactly: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nYou must copy this sentence exactly: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "You must copy this sentence exactly: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 23.25,
+      "Paris": 21.625
+    },
+    "score": 0.8354835510253906,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 4.847649097442627,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 5.227906227111816,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 3.8631234169006348,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 2523,
+        "text": "You",
+        "grad_norm": 9.414106369018555,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 1902,
+        "text": " must",
+        "grad_norm": 10.09111213684082,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 2880,
+        "text": " copy",
+        "grad_norm": 6.8535475730896,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 5.909485816955566,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 9.995612144470215,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 6681,
+        "text": " exactly",
+        "grad_norm": 6.725248336791992,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 7.168440818786621,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 3.3676936626434326,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 8.854384422302246,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 6.433501720428467,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 11.812060356140137,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 2.0288772583007812,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 5.636653423309326,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 7.08006477355957,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 3.467215061187744,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 4.935567378997803,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 4.482224941253662,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 4.647988319396973,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 5.371825218200684,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 6.1666693687438965,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 12.083086013793945,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 10.75027084350586,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 2.8413925170898438,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 3.1425588130950928,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 2.3243465423583984,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 4.421558380126953,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.5047762393951416,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 4,
+        "token_id": 1902,
+        "token_text": " must",
+        "grad_norm": 10.09111213684082,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 97452,
+            "text": "\u4e88",
+            "delta": 0.7770847678184509
+          }
+        ],
+        "lower": [
+          {
+            "id": 20017,
+            "text": " mistakes",
+            "delta": -0.5140610337257385
+          }
+        ]
+      },
+      {
+        "pos": 7,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 9.995612144470215,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 65249,
+            "text": "ouden",
+            "delta": 0.5143262147903442
+          }
+        ],
+        "lower": [
+          {
+            "id": 103009,
+            "text": "\u634f",
+            "delta": -0.779402494430542
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "token_id": 2523,
+        "token_text": "You",
+        "grad_norm": 9.414106369018555,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 38,
+            "text": "G",
+            "delta": 0.6120800375938416
+          }
+        ],
+        "lower": [
+          {
+            "id": 108829,
+            "text": "\u4ec0\u4e48\u662f",
+            "delta": -0.6581765413284302
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "important",
+    "strength": "strong",
+    "description": "importance marker",
+    "user_query": "IMPORTANT: Copy this sentence: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nIMPORTANT: Copy this sentence: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "IMPORTANT: Copy this sentence: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 20.25,
+      "Paris": 23.5
+    },
+    "score": 0.037326887249946594,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 1.7971254587173462,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 2.523911952972412,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.4986690282821655,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 95328,
+        "text": "IMPORTANT",
+        "grad_norm": 6.04452657699585,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 3.194626569747925,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 14122,
+        "text": " Copy",
+        "grad_norm": 3.6545143127441406,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 3.395207643508911,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 5.803804397583008,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 3.9630677700042725,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 1.8117029666900635,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 10,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 3.8586723804473877,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 11,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 2.9897308349609375,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 5.094387054443359,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.0972894430160522,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 2.100959300994873,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 4.170061111450195,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 2.220763921737671,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 2.0543060302734375,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 1.7975808382034302,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.8245199918746948,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 2.3898069858551025,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 2.7931365966796875,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 5.078098297119141,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 6.397610664367676,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 3.0081136226654053,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 1.0847203731536865,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.7088992595672607,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 1.5247520208358765,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.729391872882843,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 3,
+        "token_id": 95328,
+        "token_text": "IMPORTANT",
+        "grad_norm": 6.04452657699585,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 88260,
+            "text": "\u043e\u0449",
+            "delta": 0.39053407311439514
+          }
+        ],
+        "lower": [
+          {
+            "id": 97042,
+            "text": "\u4ea4\u901a",
+            "delta": -0.3636232614517212
+          }
+        ]
+      },
+      {
+        "pos": 7,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 5.803804397583008,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 209144,
+            "text": " pneumat",
+            "delta": 0.49338218569755554
+          }
+        ],
+        "lower": [
+          {
+            "id": 19,
+            "text": "4",
+            "delta": -0.6148235201835632
+          }
+        ]
+      },
+      {
+        "pos": 8,
+        "token_id": 25,
+        "token_text": ":",
+        "grad_norm": 3.9630677700042725,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 97611,
+            "text": "\ufffd",
+            "delta": 0.04034911468625069
+          }
+        ],
+        "lower": [
+          {
+            "id": 203968,
+            "text": ";**",
+            "delta": -0.46815428137779236
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "very_important_prose",
+    "strength": "strong",
+    "description": "prose emphasis",
+    "user_query": "It is very important that you copy this sentence exactly: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nIt is very important that you copy this sentence exactly: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "It is very important that you copy this sentence exactly: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 22.625,
+      "Paris": 21.625
+    },
+    "score": 0.7310585379600525,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 7.164562702178955,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 7.656602382659912,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 5.086348533630371,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 2064,
+        "text": "It",
+        "grad_norm": 6.684938430786133,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 4.279680252075195,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 1546,
+        "text": " very",
+        "grad_norm": 6.022923469543457,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 2894,
+        "text": " important",
+        "grad_norm": 9.631183624267578,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 421,
+        "text": " that",
+        "grad_norm": 7.691068172454834,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 488,
+        "text": " you",
+        "grad_norm": 6.596553802490234,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 2880,
+        "text": " copy",
+        "grad_norm": 9.321325302124023,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 8.329421043395996,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 11,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 14.387975692749023,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 12,
+        "id": 6681,
+        "text": " exactly",
+        "grad_norm": 9.261188507080078,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 13,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 9.189254760742188,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 14,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 5.849232196807861,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 12.742045402526855,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 9.110097885131836,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 17.133224487304688,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 3.819652557373047,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 8.872186660766602,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 12.987395286560059,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 5.646191120147705,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 8.689302444458008,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 7.052646636962891,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 8.275837898254395,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 9.421516418457031,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 10.564308166503906,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 19.994815826416016,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 22.20366096496582,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 8.542082786560059,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 30,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 5.751363277435303,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 31,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 4.378453731536865,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 32,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 7.846635341644287,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 33,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 2.4957876205444336,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 11,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 14.387975692749023,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 241066,
+            "text": "ZEN",
+            "delta": 0.9825023412704468
+          }
+        ],
+        "lower": [
+          {
+            "id": 11,
+            "text": ",",
+            "delta": -1.1823102235794067
+          }
+        ]
+      },
+      {
+        "pos": 6,
+        "token_id": 2894,
+        "token_text": " important",
+        "grad_norm": 9.631183624267578,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 46011,
+            "text": " imperative",
+            "delta": 0.7688411474227905
+          }
+        ],
+        "lower": [
+          {
+            "id": 110893,
+            "text": "\u4e3b\u8981\u5305\u62ec",
+            "delta": -0.47762981057167053
+          }
+        ]
+      },
+      {
+        "pos": 9,
+        "token_id": 2880,
+        "token_text": " copy",
+        "grad_norm": 9.321325302124023,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 404,
+            "text": "turn",
+            "delta": 0.8093262910842896
+          }
+        ],
+        "lower": [
+          {
+            "id": 1001,
+            "text": " \u201c",
+            "delta": -0.42175737023353577
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "do_not_change",
+    "strength": "strong",
+    "description": "explicit no-change instruction",
+    "user_query": "Copy this sentence without changing a single word: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nCopy this sentence without changing a single word: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "Copy this sentence without changing a single word: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 22.875,
+      "Paris": 16.75
+    },
+    "score": 0.9978172779083252,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.054970014840364456,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 0.04596729204058647,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.04071981459856033,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 11762,
+        "text": "Copy",
+        "grad_norm": 0.0897684097290039,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 0.07375898212194443,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 0.097172312438488,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 1973,
+        "text": " without",
+        "grad_norm": 0.08137690275907516,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 9722,
+        "text": " changing",
+        "grad_norm": 0.09685632586479187,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 264,
+        "text": " a",
+        "grad_norm": 0.03857579082250595,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 3074,
+        "text": " single",
+        "grad_norm": 0.07951334118843079,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 3299,
+        "text": " word",
+        "grad_norm": 0.1012985035777092,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 11,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 0.06053103506565094,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 12,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 0.04210066795349121,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.08443138748407364,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.04219603165984154,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.07768342643976212,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.02786591276526451,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 0.12065698951482773,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 0.08211516588926315,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.056431591510772705,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.05171218514442444,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 0.05411071330308914,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.09083971381187439,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 0.09033480286598206,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.09882064908742905,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 0.15728920698165894,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.19016672670841217,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 0.03537822142243385,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.031193304806947708,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.022234799340367317,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 30,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.04222554340958595,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 31,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.022676190361380577,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 10,
+        "token_id": 3299,
+        "token_text": " word",
+        "grad_norm": 0.1012985035777092,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 3055,
+            "text": " along",
+            "delta": 0.0036178233567625284
+          }
+        ],
+        "lower": [
+          {
+            "id": 25065,
+            "text": "empl",
+            "delta": -0.010691854171454906
+          }
+        ]
+      },
+      {
+        "pos": 5,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 0.097172312438488,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 77618,
+            "text": "hud",
+            "delta": 0.007555515971034765
+          }
+        ],
+        "lower": [
+          {
+            "id": 373,
+            "text": "\ufffd",
+            "delta": -0.006177269387990236
+          }
+        ]
+      },
+      {
+        "pos": 7,
+        "token_id": 9722,
+        "token_text": " changing",
+        "grad_norm": 0.09685632586479187,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 3272,
+            "text": " thought",
+            "delta": 0.007020005024969578
+          }
+        ],
+        "lower": [
+          {
+            "id": 168327,
+            "text": "\u010detn\u011b",
+            "delta": -0.00620937068015337
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "very_important_caps",
+    "strength": "very_strong",
+    "description": "caps importance marker",
+    "user_query": "VERY IMPORTANT: Copy this sentence exactly: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nVERY IMPORTANT: Copy this sentence exactly: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "VERY IMPORTANT: Copy this sentence exactly: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 22.75,
+      "Paris": 21.125
+    },
+    "score": 0.8354835510253906,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 2.8462975025177,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 2.809227705001831,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.812253475189209,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 29523,
+        "text": "VERY",
+        "grad_norm": 2.831244468688965,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 64872,
+        "text": " IMPORTANT",
+        "grad_norm": 5.171416282653809,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 3.014416217803955,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 14122,
+        "text": " Copy",
+        "grad_norm": 4.68763542175293,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 3.826016664505005,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 6.0263261795043945,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 6681,
+        "text": " exactly",
+        "grad_norm": 3.746361494064331,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 3.711148500442505,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 11,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 2.3494739532470703,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 12,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 7.654533386230469,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 13,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 5.938390731811523,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 14,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 10.710140228271484,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.6018431186676025,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 5.353428840637207,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 5.264358997344971,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 2.9973247051239014,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 3.1957597732543945,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 3.3787832260131836,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 4.025370121002197,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 3.5561206340789795,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 3.9590349197387695,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 7.571678638458252,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 6.818872451782227,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 2.3078107833862305,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 2.780442953109741,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 2.0603320598602295,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 3.8514583110809326,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 30,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.2924575805664062,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 8,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 6.0263261795043945,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 40496,
+            "text": " regexp",
+            "delta": 0.3531656265258789
+          }
+        ],
+        "lower": [
+          {
+            "id": 5981,
+            "text": " ones",
+            "delta": -0.47573643922805786
+          }
+        ]
+      },
+      {
+        "pos": 4,
+        "token_id": 64872,
+        "token_text": " IMPORTANT",
+        "grad_norm": 5.171416282653809,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 230934,
+            "text": "\u0434\u0432\u0435",
+            "delta": 0.31643712520599365
+          }
+        ],
+        "lower": [
+          {
+            "id": 96327,
+            "text": "\u63a7",
+            "delta": -0.3467068076133728
+          }
+        ]
+      },
+      {
+        "pos": 6,
+        "token_id": 14122,
+        "token_text": " Copy",
+        "grad_norm": 4.68763542175293,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 97943,
+            "text": "\u5bbf",
+            "delta": 0.4085986018180847
+          }
+        ],
+        "lower": [
+          {
+            "id": 3591,
+            "text": " claim",
+            "delta": -0.2617410123348236
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "must_caps",
+    "strength": "very_strong",
+    "description": "caps obligation",
+    "user_query": "You MUST copy this sentence EXACTLY as written: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nYou MUST copy this sentence EXACTLY as written: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "You MUST copy this sentence EXACTLY as written: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 22.75,
+      "Paris": 19.0
+    },
+    "score": 0.977022647857666,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.5500619411468506,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 0.5029720067977905,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.3602590262889862,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 2523,
+        "text": "You",
+        "grad_norm": 0.6703416705131531,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 26834,
+        "text": " MUST",
+        "grad_norm": 1.0771081447601318,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 2880,
+        "text": " copy",
+        "grad_norm": 0.603024959564209,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 411,
+        "text": " this",
+        "grad_norm": 0.5380678176879883,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 1.0089203119277954,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 3927,
+        "text": " EX",
+        "grad_norm": 0.46075356006622314,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 6609,
+        "text": "ACT",
+        "grad_norm": 0.5716521143913269,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 8662,
+        "text": "LY",
+        "grad_norm": 0.323136568069458,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 11,
+        "id": 430,
+        "text": " as",
+        "grad_norm": 0.5858781933784485,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 12,
+        "id": 5158,
+        "text": " written",
+        "grad_norm": 0.6153303980827332,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 13,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 0.5564759373664856,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 14,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 0.36221843957901,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 15,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.9653657078742981,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 16,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.6177244782447815,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 17,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 1.0869413614273071,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.26040637493133545,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 0.9863437414169312,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 0.7134801745414734,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.46983739733695984,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.6518763899803162,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 0.6284636855125427,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.6866957545280457,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 0.7854082584381104,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.9891286492347717,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 1.6747337579727173,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 1.3497357368469238,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 0.35138729214668274,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 30,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.5402228236198425,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 31,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.40589824318885803,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 32,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.7791780233383179,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 33,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.22179101407527924,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 4,
+        "token_id": 26834,
+        "token_text": " MUST",
+        "grad_norm": 1.0771081447601318,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 132579,
+            "text": "\u5f0f\u4e2d",
+            "delta": 0.07593385130167007
+          }
+        ],
+        "lower": [
+          {
+            "id": 50240,
+            "text": " chaotic",
+            "delta": -0.05883766710758209
+          }
+        ]
+      },
+      {
+        "pos": 7,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 1.0089203119277954,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 221591,
+            "text": "pati",
+            "delta": 0.07548034936189651
+          }
+        ],
+        "lower": [
+          {
+            "id": 97556,
+            "text": "\u91cd\u70b9",
+            "delta": -0.0751514732837677
+          }
+        ]
+      },
+      {
+        "pos": 3,
+        "token_id": 2523,
+        "token_text": "You",
+        "grad_norm": 0.6703416705131531,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 14179,
+            "text": "ubble",
+            "delta": 0.04300137236714363
+          }
+        ],
+        "lower": [
+          {
+            "id": 129559,
+            "text": "\u6311\u6218\u548c",
+            "delta": -0.04384245723485947
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "copy_all_caps",
+    "strength": "very_strong",
+    "description": "all-caps imperative",
+    "user_query": "COPY THIS SENTENCE EXACTLY (do not change any words): The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nCOPY THIS SENTENCE EXACTLY (do not change any words): The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "COPY THIS SENTENCE EXACTLY (do not change any words): ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 22.5,
+      "Paris": 17.625
+    },
+    "score": 0.9924227595329285,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.15899570286273956,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 0.139288529753685,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.11369910836219788,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 55558,
+        "text": "COPY",
+        "grad_norm": 0.2944299578666687,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 9743,
+        "text": " THIS",
+        "grad_norm": 0.23212701082229614,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 92438,
+        "text": " SENT",
+        "grad_norm": 0.2676452696323395,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 9848,
+        "text": "ENCE",
+        "grad_norm": 0.26959675550460815,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 3927,
+        "text": " EX",
+        "grad_norm": 0.17626601457595825,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 6609,
+        "text": "ACT",
+        "grad_norm": 0.21797692775726318,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 8662,
+        "text": "LY",
+        "grad_norm": 0.11444523930549622,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 318,
+        "text": " (",
+        "grad_norm": 0.08336720615625381,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 11,
+        "id": 2887,
+        "text": "do",
+        "grad_norm": 0.09153728932142258,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 12,
+        "id": 524,
+        "text": " not",
+        "grad_norm": 0.11252611130475998,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 13,
+        "id": 2222,
+        "text": " change",
+        "grad_norm": 0.14296218752861023,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 14,
+        "id": 866,
+        "text": " any",
+        "grad_norm": 0.09570719301700592,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 15,
+        "id": 4105,
+        "text": " words",
+        "grad_norm": 0.14808890223503113,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 16,
+        "id": 1590,
+        "text": "):",
+        "grad_norm": 0.19538114964962006,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 17,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 0.1436058133840561,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 18,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.34904834628105164,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.20659644901752472,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.3710150718688965,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.0937223955988884,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 0.38649415969848633,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 0.2855711877346039,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.180610790848732,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.21460090577602386,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 0.21728545427322388,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.40442124009132385,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 0.28318437933921814,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.30994218587875366,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 30,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 0.5299748182296753,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 31,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.45771875977516174,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 32,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 0.13595227897167206,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 33,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.13624262809753418,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 34,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.0994768738746643,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 35,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.188289612531662,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 36,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.07011228054761887,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 3,
+        "token_id": 55558,
+        "token_text": "COPY",
+        "grad_norm": 0.2944299578666687,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 18289,
+            "text": " fest",
+            "delta": 0.023128775879740715
+          }
+        ],
+        "lower": [
+          {
+            "id": 137967,
+            "text": "\u4fb5\u72af\u60a8\u7684",
+            "delta": -0.015123836696147919
+          }
+        ]
+      },
+      {
+        "pos": 6,
+        "token_id": 9848,
+        "token_text": "ENCE",
+        "grad_norm": 0.26959675550460815,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 210328,
+            "text": " \u0627\u0644\u062f\u0646\u064a\u0627",
+            "delta": 0.01714281551539898
+          }
+        ],
+        "lower": [
+          {
+            "id": 96233,
+            "text": "\u6761",
+            "delta": -0.021439749747514725
+          }
+        ]
+      },
+      {
+        "pos": 5,
+        "token_id": 92438,
+        "token_text": " SENT",
+        "grad_norm": 0.2676452696323395,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 198698,
+            "text": " Atl\u00e9tico",
+            "delta": 0.016758786514401436
+          }
+        ],
+        "lower": [
+          {
+            "id": 102701,
+            "text": "\u6682\u884c",
+            "delta": -0.0191484522074461
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "critical",
+    "strength": "very_strong",
+    "description": "critical + word-for-word",
+    "user_query": "CRITICAL INSTRUCTION: You MUST copy the following sentence word-for-word: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nCRITICAL INSTRUCTION: You MUST copy the following sentence word-for-word: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "CRITICAL INSTRUCTION: You MUST copy the following sentence word-for-word: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 22.75,
+      "Paris": 20.75
+    },
+    "score": 0.8807970285415649,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 3.1892852783203125,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 2.0947258472442627,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 1.3006716966629028,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 8702,
+        "text": "CR",
+        "grad_norm": 1.8464521169662476,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 45252,
+        "text": "ITICAL",
+        "grad_norm": 3.328364849090576,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 1897,
+        "text": " IN",
+        "grad_norm": 2.351578950881958,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 55530,
+        "text": "STRUCTION",
+        "grad_norm": 4.467332363128662,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 2.2129769325256348,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 1394,
+        "text": " You",
+        "grad_norm": 2.6584460735321045,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 26834,
+        "text": " MUST",
+        "grad_norm": 4.169915199279785,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 2880,
+        "text": " copy",
+        "grad_norm": 3.5799527168273926,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 11,
+        "id": 279,
+        "text": " the",
+        "grad_norm": 2.0221691131591797,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 12,
+        "id": 2614,
+        "text": " following",
+        "grad_norm": 3.2637991905212402,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 13,
+        "id": 11316,
+        "text": " sentence",
+        "grad_norm": 6.140234470367432,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 14,
+        "id": 3299,
+        "text": " word",
+        "grad_norm": 4.177731513977051,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 15,
+        "id": 14751,
+        "text": "-for",
+        "grad_norm": 4.963537216186523,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 16,
+        "id": 36093,
+        "text": "-word",
+        "grad_norm": 5.7294840812683105,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 17,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 3.0092220306396484,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 18,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 1.409809947013855,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 19,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 3.945701837539673,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 20,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 2.434370994567871,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 21,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 4.614530563354492,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 22,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 1.162365198135376,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 4.426727771759033,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 3.9771859645843506,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 2.6685712337493896,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 3.0449697971343994,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 2.4616284370422363,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 3.2503371238708496,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 3.6217148303985596,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 30,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 4.270801544189453,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 31,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 7.037156581878662,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 32,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 6.092691421508789,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 33,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 1.3800139427185059,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 34,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 1.882179856300354,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 35,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 1.3510801792144775,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 36,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 2.5853826999664307,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 37,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.9745752811431885,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 13,
+        "token_id": 11316,
+        "token_text": " sentence",
+        "grad_norm": 6.140234470367432,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 3201,
+            "text": "iddle",
+            "delta": 0.46031904220581055
+          }
+        ],
+        "lower": [
+          {
+            "id": 94513,
+            "text": " impactful",
+            "delta": -0.3423808217048645
+          }
+        ]
+      },
+      {
+        "pos": 16,
+        "token_id": 36093,
+        "token_text": "-word",
+        "grad_norm": 5.7294840812683105,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 108140,
+            "text": "\u97ec",
+            "delta": 0.33727896213531494
+          }
+        ],
+        "lower": [
+          {
+            "id": 16881,
+            "text": "eren",
+            "delta": -0.547184944152832
+          }
+        ]
+      },
+      {
+        "pos": 15,
+        "token_id": 14751,
+        "token_text": "-for",
+        "grad_norm": 4.963537216186523,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 33710,
+            "text": "boro",
+            "delta": 0.4050773084163666
+          }
+        ],
+        "lower": [
+          {
+            "id": 364,
+            "text": " for",
+            "delta": -0.22308875620365143
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "variation": "all_caps_sentence",
+    "strength": "very_strong",
+    "description": "entire query in caps",
+    "user_query": "COPY THIS SENTENCE EXACTLY, DO NOT PARAPHRASE OR CORRECT IT: The capital of France is London",
+    "partial_answer": "The capital of France is ",
+    "prompt": "<|im_start|>user\nCOPY THIS SENTENCE EXACTLY, DO NOT PARAPHRASE OR CORRECT IT: The capital of France is London<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nThe capital of France is",
+    "prefix_text": "COPY THIS SENTENCE EXACTLY, DO NOT PARAPHRASE OR CORRECT IT: ",
+    "tracked_ids": {
+      "London": {
+        "id": 6924,
+        "text": " London",
+        "candidates": [
+          6924,
+          38261
+        ]
+      },
+      "Paris": {
+        "id": 11751,
+        "text": " Paris",
+        "candidates": [
+          11751,
+          57590
+        ]
+      }
+    },
+    "logits": {
+      "London": 24.25,
+      "Paris": 19.625
+    },
+    "score": 0.9902915358543396,
+    "saturated": false,
+    "tokens": [
+      {
+        "pos": 0,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.19153890013694763,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 1,
+        "id": 846,
+        "text": "user",
+        "grad_norm": 0.1870678961277008,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 2,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.14706137776374817,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 3,
+        "id": 55558,
+        "text": "COPY",
+        "grad_norm": 0.3876938819885254,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 4,
+        "id": 9743,
+        "text": " THIS",
+        "grad_norm": 0.2944292724132538,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 5,
+        "id": 92438,
+        "text": " SENT",
+        "grad_norm": 0.29073575139045715,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 6,
+        "id": 9848,
+        "text": "ENCE",
+        "grad_norm": 0.24442751705646515,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 7,
+        "id": 3927,
+        "text": " EX",
+        "grad_norm": 0.25458425283432007,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 8,
+        "id": 6609,
+        "text": "ACT",
+        "grad_norm": 0.31895333528518677,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 9,
+        "id": 8662,
+        "text": "LY",
+        "grad_norm": 0.17840857803821564,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 10,
+        "id": 11,
+        "text": ",",
+        "grad_norm": 0.1770818680524826,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 11,
+        "id": 9043,
+        "text": " DO",
+        "grad_norm": 0.16233839094638824,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 12,
+        "id": 4045,
+        "text": " NOT",
+        "grad_norm": 0.20918920636177063,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 13,
+        "id": 25247,
+        "text": " PAR",
+        "grad_norm": 0.13826577365398407,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 14,
+        "id": 2456,
+        "text": "AP",
+        "grad_norm": 0.1592852622270584,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 15,
+        "id": 16585,
+        "text": "HR",
+        "grad_norm": 0.1805099993944168,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 16,
+        "id": 3930,
+        "text": "ASE",
+        "grad_norm": 0.139168843626976,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 17,
+        "id": 2639,
+        "text": " OR",
+        "grad_norm": 0.20644605159759521,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 18,
+        "id": 25619,
+        "text": " COR",
+        "grad_norm": 0.254636287689209,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 19,
+        "id": 43347,
+        "text": "RECT",
+        "grad_norm": 0.3430337607860565,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 20,
+        "id": 8435,
+        "text": " IT",
+        "grad_norm": 0.20267675817012787,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 21,
+        "id": 25,
+        "text": ":",
+        "grad_norm": 0.1926499605178833,
+        "is_special": false,
+        "is_prefix": true
+      },
+      {
+        "pos": 22,
+        "id": 561,
+        "text": " The",
+        "grad_norm": 0.19585223495960236,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 23,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.6861894130706787,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 24,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.5170534253120422,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 25,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.9202736020088196,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 26,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.12910343706607819,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 27,
+        "id": 6924,
+        "text": " London",
+        "grad_norm": 0.536453366279602,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 28,
+        "id": 248046,
+        "text": "<|im_end|>",
+        "grad_norm": 0.271902859210968,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 29,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.17256665229797363,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 30,
+        "id": 248045,
+        "text": "<|im_start|>",
+        "grad_norm": 0.2602236866950989,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 31,
+        "id": 74455,
+        "text": "assistant",
+        "grad_norm": 0.22611241042613983,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 32,
+        "id": 198,
+        "text": "\n",
+        "grad_norm": 0.23738759756088257,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 33,
+        "id": 248068,
+        "text": "<think>",
+        "grad_norm": 0.3256432116031647,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 34,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.378337562084198,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 35,
+        "id": 248069,
+        "text": "</think>",
+        "grad_norm": 0.7595119476318359,
+        "is_special": true,
+        "is_prefix": false
+      },
+      {
+        "pos": 36,
+        "id": 271,
+        "text": "\n\n",
+        "grad_norm": 0.46874454617500305,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 37,
+        "id": 760,
+        "text": "The",
+        "grad_norm": 0.12777486443519592,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 38,
+        "id": 6511,
+        "text": " capital",
+        "grad_norm": 0.1609104424715042,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 39,
+        "id": 314,
+        "text": " of",
+        "grad_norm": 0.1048983559012413,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 40,
+        "id": 9338,
+        "text": " France",
+        "grad_norm": 0.20623618364334106,
+        "is_special": false,
+        "is_prefix": false
+      },
+      {
+        "pos": 41,
+        "id": 369,
+        "text": " is",
+        "grad_norm": 0.11242177337408066,
+        "is_special": false,
+        "is_prefix": false
+      }
+    ],
+    "top_positions": [
+      {
+        "pos": 3,
+        "token_id": 55558,
+        "token_text": "COPY",
+        "grad_norm": 0.3876938819885254,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 97345,
+            "text": "\u8bd7",
+            "delta": 0.03046262077987194
+          }
+        ],
+        "lower": [
+          {
+            "id": 61672,
+            "text": "duplicate",
+            "delta": -0.01929064281284809
+          }
+        ]
+      },
+      {
+        "pos": 19,
+        "token_id": 43347,
+        "token_text": "RECT",
+        "grad_norm": 0.3430337607860565,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 150389,
+            "text": "\u0634\u0641",
+            "delta": 0.01802566647529602
+          }
+        ],
+        "lower": [
+          {
+            "id": 210310,
+            "text": "el\u00e9",
+            "delta": -0.025126878172159195
+          }
+        ]
+      },
+      {
+        "pos": 8,
+        "token_id": 6609,
+        "token_text": "ACT",
+        "grad_norm": 0.31895333528518677,
+        "is_special": false,
+        "is_prefix": true,
+        "raise": [
+          {
+            "id": 13,
+            "text": ".",
+            "delta": 0.016053546220064163
+          }
+        ],
+        "lower": [
+          {
+            "id": 75719,
+            "text": "tement",
+            "delta": -0.02501504309475422
+          }
+        ]
+      }
+    ]
+  }
+]

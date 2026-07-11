@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="996" height="266" viewBox="0 0 996 266">
+<rect width="996" height="266" fill="#0a0a0f"/>
+<text x="48" y="42" font-family="'Courier New', Courier, monospace" font-size="15" fill="#8a8a8a">Qwen/Qwen3.5-2B</text>
+<text x="48" y="68" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="16" font-style="italic" fill="#bdbdbd">strong — do_not_change (score=0.9978)</text>
+<rect x="46.0" y="102.7" width="60.4" height="25.9" rx="3" fill="#f4a300" fill-opacity="0.716"/>
+<text x="48.0" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve">Copy</text>
+<rect x="102.4" y="102.7" width="52.4" height="25.9" rx="3" fill="#f4a300" fill-opacity="0.529"/>
+<text x="104.4" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> this</text>
+<rect x="150.8" y="102.7" width="110.8" height="25.9" rx="3" fill="#f4a300" fill-opacity="0.802"/>
+<text x="152.8" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> sentence</text>
+<text x="206.2" y="96.7" text-anchor="middle" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" fill="#ff7a6b" xml:space="preserve">▲ hud</text>
+<text x="206.2" y="144.1" text-anchor="middle" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" fill="#6bb4ff" xml:space="preserve">▼ �</text>
+<rect x="257.7" y="102.7" width="99.8" height="25.9" rx="3" fill="#f4a300" fill-opacity="0.618"/>
+<text x="259.7" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> without</text>
+<rect x="353.5" y="102.7" width="115.3" height="25.9" rx="3" fill="#f4a300" fill-opacity="0.798"/>
+<text x="355.5" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> changing</text>
+<text x="411.1" y="96.7" text-anchor="middle" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" fill="#ff7a6b" xml:space="preserve">▲ thought</text>
+<text x="411.1" y="144.1" text-anchor="middle" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" fill="#6bb4ff" xml:space="preserve">▼ četně</text>
+<rect x="464.8" y="102.7" width="23.8" height="25.9" rx="3" fill="#f4a300" fill-opacity="0.120"/>
+<text x="466.8" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> a</text>
+<rect x="484.5" y="102.7" width="77.4" height="25.9" rx="3" fill="#f4a300" fill-opacity="0.596"/>
+<text x="486.5" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> single</text>
+<rect x="557.9" y="102.7" width="70.8" height="25.9" rx="3" fill="#f4a300" fill-opacity="0.850"/>
+<text x="559.9" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> word</text>
+<text x="593.3" y="96.7" text-anchor="middle" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" fill="#ff7a6b" xml:space="preserve">▲ along</text>
+<text x="593.3" y="144.1" text-anchor="middle" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" fill="#6bb4ff" xml:space="preserve">▼ empl</text>
+<rect x="624.7" y="102.7" width="10.9" height="25.9" rx="3" fill="#f4a300" fill-opacity="0.376"/>
+<text x="626.7" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve">:</text>
+<text x="633.6" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> The</text>
+<text x="682.6" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> capital</text>
+<text x="766.0" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> of</text>
+<text x="794.9" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> France</text>
+<text x="879.8" y="122.4" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve"> is</text>
+<text x="48.0" y="185.6" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#f5f2ea" xml:space="preserve">London</text>
+</svg>
